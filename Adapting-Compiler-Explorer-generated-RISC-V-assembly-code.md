@@ -20,7 +20,7 @@ int fact(int n)
    return ( result );
 }
 ```
-Where we define the argument for the function as a global variable. This will yield a symbol that is stored in the static data segment of the output assembly file.
+Where we define the argument for the function as a global variable. This will yield a symbol that is stored in the static data segment of the output assembly file.  
 This initially produces the following RISC-V assembly file (With compiler flag -O3):
 ```
 fact(int):                               # @fact(int)
@@ -47,12 +47,12 @@ fact(int):                               # @fact(int)
 arg:
         .word   7                       # 0x7
 ```
-This is already pretty good! Compiler Explorer helpfully colors the different segments of both the C source code and the RISC-V assembly code to indicate which code-segments are generated from what. 
-The biggest issue is `call    __mulsi3`. This is an attempt to call a runtime function for calculating the product of two registers (a0 and a1) - For more info on runtime function calls, refer to [compiler-rt](https://compiler-rt.llvm.org/). Since Ripes supports RV32M - the ISA extension for integer multiplication and division, we can replace such a call with an instruction being `mul a0 a0 a1`. The input registers are `a0, a1` since these are the function argument/return registers, which was already prepared for a call to `__mulsi3`, and the output register is `a0`, a function return value register.
+This is already pretty good! Compiler Explorer helpfully colors the different segments of both the C source code and the RISC-V assembly code to indicate which code-segments are generated from what.  
+The biggest issue is `call    __mulsi3`. This is an attempt to call a runtime function for calculating the product of two registers (`a0` and `a1`) - For more info on runtime function calls, refer to [compiler-rt](https://compiler-rt.llvm.org/). Since Ripes supports RV32M - the ISA extension for integer multiplication and division, we can replace such a call with an instruction being `mul a0 a0 a1`. The input registers are `a0, a1` since these are the function argument/return registers, which was already prepared for a call to `__mulsi3`, and the output register is `a0`, a function return value register.
 
 Next up, the Ripes assembler does not have a notion of function calls and as such, we must remove the function argument for `fact`, and simply specify the assembly label as being `fact:`.
 
-For specifying variables to be loaded into simulator memory, we must specify that `arg` resides in the `.data` segment. Thus, we need to move the `arg` specification to the top of the file, and discern between the `.data` `.text` segment of the file. The top segment of the file should therefore look like this:
+For specifying variables to be loaded into simulator memory, we must specify that `arg` resides in the `.data` segment. Thus, we need to move the `arg` specification to the top of the file, and discern between the `.data` and `.text` segments of the file. The top segment of the file should therefore look like this:
 ```
 .data
 arg: .word 7
@@ -61,16 +61,16 @@ arg: .word 7
 ...
 ```
 
-Finally, we need to drive our factorial function with the function argument. To do this, we write a small main function as the entry code:
+Finally, we need to run our factorial function with `arg` as an argument. To do this, we write a small main function as the entry code:
 ```
 main:
         lw       a0, arg
         jal      ra, fact
         jal      zero, end
 ```
-as well as write a label at the end of our file `end:`, which we will jump to, to exit the program.
+as well as write a label at the end of our file - `end:`, which we will jump to, to exit the program.
 
-And thus the following code will be runable in Ripes:
+And thus the following code will be runnable in Ripes:
 ```
 .data
 arg:
@@ -105,4 +105,4 @@ fact:                               # @fact(int)
 end:
 ```
 
-If this code is run in Ripes, register `a0` will contain the value `5040` after execution. 
+When this is run, register `a0` will contain the value `5040` after execution. 
