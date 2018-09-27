@@ -9,8 +9,7 @@ Initially, we define our factorial function as being:
 ```C
 int arg = 7;
 
-int fact(int n)
-{
+int fact(int n) {
    int c;
    int result = 1;
  
