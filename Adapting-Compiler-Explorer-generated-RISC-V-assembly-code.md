@@ -14,10 +14,10 @@ int fact(int n)
    int c;
    int result = 1;
  
-   for( c = 1 ; c <= n ; c++ )
+   for(c = 1 ; c <= n ; c++)
          result = result*c;
  
-   return ( result );
+   return result;
 }
 ```
 Where we define the argument for the function as a global variable. This will yield a symbol that is stored in the static data segment of the output assembly file.  
