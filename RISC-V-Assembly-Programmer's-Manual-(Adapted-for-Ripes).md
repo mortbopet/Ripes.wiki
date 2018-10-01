@@ -1,5 +1,5 @@
 This document describes the RISC-V Assembly programming syntax.
-Adapted from the official RISC-V Assembly Programmer's Manual, [https://github.com/riscv/riscv-asm-manual/blob/master/riscv-asm.md](https://github.com/riscv/riscv-asm-manual/blob/master/riscv-asm.md). The official document has been modified to not include assembler directives which are not supported in Ripes.
+Adapted from the official RISC-V Assembly Programmer's Manual, [https://github.com/riscv/riscv-asm-manual/blob/master/riscv-asm.md](https://github.com/riscv/riscv-asm-manual/blob/master/riscv-asm.md). The official document has been modified to only include assembler directives which are supported in Ripes.
 
 Ripes is bundled with various RISC-V assembly examples that explores many of the available assembler directives and instructions. The example `complexmult.s` is recommended - located (in Ripes) at `File->Load Example...->Assembly->complexmult.s`.
 
@@ -16,11 +16,6 @@ The RISC-V Assembly Programmer's Manual is
 It is licensed under the Creative Commons Attribution 4.0 International License
 (CC-BY 4.0). The full license text is available at
 https://creativecommons.org/licenses/by/4.0/.
-
-# Command-Line Arguments
-
-I think it's probably better to beef up the binutils documentation rather than
-duplicating it here.
 
 # Registers
 
