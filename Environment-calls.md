@@ -10,7 +10,7 @@ In ripes, the following environment calls are supported:
 ## Examples:
 
 ### Printing an integer
-`
+```
 .data
 a: .word 1
 
@@ -19,10 +19,10 @@ main:
 li a0 1
 lw a1 a
 ecall
-`
+```
 
 ### Printing a string
-`
+```
 .data
 str: .string "abc"
 
@@ -31,11 +31,11 @@ main:
 li a0 4
 la a1 str
 ecall
-`
+```
 
 ### Stopping the simulator
 To stop the Ripes simulator, either use the `ecall` convention as below, or branch to a label that is located at the end of the `.text` segment in the source code.
-`
+```
 .text
 main:
 li a0 10
@@ -44,4 +44,4 @@ ecall
 li a1 1
 li a2 1
 li a3 1
-`
+```
