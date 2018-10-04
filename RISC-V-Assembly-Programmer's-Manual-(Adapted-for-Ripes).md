@@ -146,5 +146,5 @@ a: .word 1
 
 .text
 main:
-lw a0 , a
+la a0 , a
 ```
