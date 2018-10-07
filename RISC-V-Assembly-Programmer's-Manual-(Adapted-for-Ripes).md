@@ -113,7 +113,7 @@ Directive    | Arguments                      | Description
 .4byte       | expression [, expression]*     | 32-bit comma separated words
 .word        | expression [, expression]*     | 32-bit comma separated words
 .long        | expression [, expression]*     | 32-bit comma separated words
-.zero        | integer                        | emit $integer zero bytes
+.zero        | integer                        | emit $integer zero-valued bytes
 
 
 Labels
