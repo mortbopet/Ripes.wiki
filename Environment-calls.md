@@ -8,31 +8,24 @@ In ripes, the following environment calls are supported:
 | 10 | x                   | exit         | Halts the simulator                                          |
 
 
-## Examples:
-
-### Printing an integer
-```
-.data
-a: .word 1
-
-.text
-main:
-li a0 1
-lw a1 a
-ecall
-```
-
-### Printing a string
+## Printing to console
 ```
 .data
 str: .string "abc"
 
 .text
-main:
-li a0 4
+li a0 1
+li a1 42
+ecall     # prints "1" to console
+
+li a0 2
+ecall     # prints "*" to console (ASCII(42) = '*')
+
 la a1 str
-ecall
+li a0 4
+ecall     # Prints "abc" to console
 ```
+For further elaborations on printing in the Ripes simulator, refer to the "Console printing" example which is bundled with the application.
 
 ### Stopping the simulator
 To stop the Ripes simulator, either use the `ecall` convention as below, or branch to a label that is located at the end of the `.text` segment in the source code.
