@@ -34,7 +34,7 @@ To stop the Ripes simulator, either use the `ecall` convention as below, or bran
 main:
 li a0 10
 ecall
-# these will not get executed
+# The following instructions will not get executed
 li a1 1
 li a2 1
 li a3 1
