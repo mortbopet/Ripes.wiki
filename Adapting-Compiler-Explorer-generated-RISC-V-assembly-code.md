@@ -47,7 +47,7 @@ arg:
         .word   7                       # 0x7
 ```
 This is already pretty good! Compiler Explorer helpfully colors the different segments of both the C source code and the RISC-V assembly code to indicate which code-segments are generated from what.  
-The biggest issue is `call    __mulsi3`. This is an attempt to call a runtime function for calculating the product of two registers (`a0` and `a1`) - For more info on runtime function calls, refer to [compiler-rt](https://compiler-rt.llvm.org/). Since Ripes supports RV32M - the ISA extension for integer multiplication and division, we can replace such a call with an instruction being `mul a0 a0 a1`. The input registers are `a0, a1` since these are the function argument/return registers, which was already prepared for a call to `__mulsi3`, and the output register is `a0`, a function return value register.
+The biggest issue is `call    __mulsi3`. This is an attempt to call a built-in runtime function for calculating the product of two registers (`a0` and `a1`) - For more info on runtime function calls, refer to [compiler-rt](https://compiler-rt.llvm.org/). Since Ripes supports RV32M - the ISA extension for integer multiplication and division, such a call may be replaced with theinstruction `mul a0 a0 a1`. The input registers are `a0, a1` given that these are the function argument/return registers, which was already prepared for a call to `__mulsi3` as per the [RISC-V calling convention](https://riscv.org/wp-content/uploads/2015/01/riscv-calling.pdf), and the output register is `a0`, a function return value register.
 
 Next up, the Ripes assembler does not support the characters `(` and `)` in a label, which means that `fact(int)` must be changed to `fact`.
 
