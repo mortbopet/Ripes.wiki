@@ -78,7 +78,7 @@ main:
         lw       a0, arg
         jal      ra, fact
         jal      zero, end
-fact(int):                           # @fact(int)
+fact:                                  # @fact(int)
         addi    sp, sp, -16
         sw      ra, 12(sp)
         sw      s1, 8(sp)
