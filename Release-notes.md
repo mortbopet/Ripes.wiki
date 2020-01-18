@@ -8,7 +8,7 @@ Release note:
 - [Reversible circuits](#Reversible-Circuits)
 - [Labeled circuit signals](#Labeled-Circuit-Signals)
 - [ELF support](#ELF-support)
-- [UI overhaul](#UI-overhaul)
+- [UI/Usage Changes](#UI/Usage-Changes)
 
 ### Multiple Processor Models
    - Single cycle, 5 stage wo/, 5 stage w/.
@@ -20,9 +20,9 @@ useful for investigating specific pipeline situations and how they were set up
 ### ELF support
 For a guide on how to build executable files compatible with Ripes, see (ref).
 
-### UI overhaul
+### UI/Usage Changes
 changes:
-- ecall code now in register a7, compatible with linux ABI as well as other popular educational simulators
+- ecall code now in register `a7`, compatible with linux ABI as well as other popular educational simulators.
 
 dev stuff:
 
