@@ -20,6 +20,10 @@ useful for investigating specific pipeline situations and how they were set up
 ### ELF support
 For a guide on how to build executable files compatible with Ripes, see (ref).
 
+### Intractable processor view
+- Clicking a port of a component will highlight the wire connected to the given port.
+- If a different arrangement of the components is desired, the view may be unlocked (right click outside the processor model). Then, components may be moved and wires may be modified.
+
 ### UI/Usage Changes
 changes:
 - ecall code now in register `a7`, compatible with linux ABI as well as other popular educational simulators.
