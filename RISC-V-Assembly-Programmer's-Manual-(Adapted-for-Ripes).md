@@ -1,7 +1,7 @@
 This document describes the RISC-V Assembly programming syntax.
 Adapted from the official RISC-V Assembly Programmer's Manual, [https://github.com/riscv/riscv-asm-manual/blob/master/riscv-asm.md](https://github.com/riscv/riscv-asm-manual/blob/master/riscv-asm.md). The official document has been modified to only include assembler directives which are supported in Ripes.
 
-Ripes is bundled with various RISC-V assembly examples that explores many of the available assembler directives and instructions. The example `complexmult.s` is recommended - located (in Ripes) at `File->Load Example->Complex multiplication`.
+Ripes is bundled with various RISC-V assembly examples that explores many of the available assembler directives and instructions located under the `File->Load example` menu.
 
 # RISC-V Assembly Programmer's Manual
 
