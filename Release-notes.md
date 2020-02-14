@@ -1,36 +1,33 @@
 # Ripes Release Notes
 
 ## Ripes v2.0
+The latest major release of Ripes represents a major overhaul of most parts of the codebase; mainly the simulator/visualization infrastructure as well as most of the MVC models used throughout.  
+As of version 2.0, Ripes is now based on simulators implemented in [VSRTL](https://github.com/mortbopet/VSRTL), a C++ framework for describing and visualizing digital circuits.  
+For an introduction to many of the new features, please refer to the [introduction](https://github.com/mortbopet/Ripes/wiki/(2.0)-Introduction) wiki page.
 
-Release note:
+### What's new
+#### Multiple Processor Models
+As of version 2.0, Ripes now ships with the following four processor models:
+   - Single cycle
+   - 5 Stage without hazard detection/resolution and fowarding
+   - 5 Stage without hazard detection/resolution
+   - 5-stage Pipeline
 
-- [Multiple processor Models](#Multiple-Processor-Models)
-- [Reversible circuits](#Reversible-Circuits)
-- [Labeled circuit signals](#Labeled-Circuit-Signals)
-- [ELF support](#ELF-support)
-- [UI/Usage Changes](#UI/Usage-Changes)
+Each processor is provided with two layouts:
+- **Standard**: A simplified view of the processor. Control components and signals are omitted.
+- **Extended**: An extended view of the processor. Control components and signals are visible as well as wire bit-widths.
 
-### Multiple Processor Models
-   - Single cycle, 5 stage wo/, 5 stage w/.
-### Reversible Circuits
-useful for investigating specific pipeline situations and how they were set up
+#### Reversible Circuits
+Utilizing VSRTLs reversible circuit simulation, it is now possible to "undo" clocking the circuit (denoted as *reversing*). This may come in handy for investigating specific pipeline situations and how they were set up.  
+All UI parts, such as the instruction view and execution statistics are modified accordingly, when reversing the circuit.
 
-### Labeled Circuit Signals
-
-### ELF support
-For a guide on how to build executable files compatible with Ripes, see (ref).
-
-### Intractable processor view
+#### Interactable Processor View
 - Clicking a port of a component will highlight the wire connected to the given port. This is especially helpful when trying to get an overview of some of the more complex circuit layouts.
 - If a different arrangement of the components is desired, the view may be unlocked (right click outside the processor model). Then, components may be moved and wires may be modified.
 
-### UI/Usage Changes
-changes:
-- ecall code now in register `a7`, compatible with linux ABI as well as other popular educational simulators.
+#### ELF support
+Ripes may now load and execute ELF files compiled for the RV32IM instruction set. For a guide on how to compile and execute an example C program, refer to the following wiki page:
+[Executing C programs with Ripes](https://github.com/mortbopet/Ripes/wiki/(2.0)-Executing-C-programs-with-Ripes)
 
-dev stuff:
-
-### For Developers
-- VSRTL based
-
-## Ripes v1.0
+#### UI/Usage Changes
+- The `ecall` function code is now required to be in register `a7`, compatible with the linux ABI as well as other popular educational simulators.
