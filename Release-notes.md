@@ -31,3 +31,4 @@ Ripes may now load and execute ELF files compiled for the RV32IM instruction set
 
 #### UI/Usage Changes
 - The `ecall` function code is now required to be in register `a7`, compatible with the linux ABI as well as other popular educational simulators.
+- (Almost) all parts of the UI has been rewritten, removing a bunch of ugly code, hacks and bugs.
