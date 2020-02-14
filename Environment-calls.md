@@ -6,10 +6,10 @@ In Ripes, the following environment calls are supported:
 | 2  | (float to print) | print_float | Prints the value located in `a0` as a floating point number | 
 | 4  | (pointer to string) | print_string | Prints the null-terminated string located at address in `a0` |
 | 10 | -                   | exit         | Halts the simulator|
-| 11 | (char to print) | Prints the value located in `a0` as an ASCII character |
-| 34 | (integer to print) | Prints the value located in `a0` as a hex number |
-| 35 | (integer to print) | Prints the value located in `a0` as a binary number |
-| 36 | (integer to print) | Prints the value located in `a0` as an unsigned integer |
+| 11 | (char to print) | print_char | Prints the value located in `a0` as an ASCII character |
+| 34 | (integer to print) | print_hex | Prints the value located in `a0` as a hex number |
+| 35 | (integer to print) | print_bin | Prints the value located in `a0` as a binary number |
+| 36 | (integer to print) | print_unsigned | Prints the value located in `a0` as an unsigned integer |
 | 93 | (status code) | exit | Halts the simulator and exits with status code in `a0` |
 
 
