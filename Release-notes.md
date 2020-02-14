@@ -7,7 +7,8 @@ For an introduction to many of the new features, please refer to the [introducti
 
 ### What's new
 #### Multiple Processor Models
-As of version 2.0, Ripes now ships with the following four processor models:
+The set of processor models shipping in version 2.0 (described below) aims to address each level of added complexity when going from a single cycle processor to a fully functioning, in-order pipelined processor. Version 2.0 introduces the following processor models:
+
    - Single cycle
    - 5 Stage without hazard detection/resolution and fowarding
    - 5 Stage without hazard detection/resolution
