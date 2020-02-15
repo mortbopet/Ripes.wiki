@@ -5,7 +5,7 @@ The following sections serves as an introduction to the main features of Ripes.
 
 ## The Editor Tab
 <p align="center">
-    <img src="https://github.com/mortbopet/Ripes/blob/2.0-dev/resources/images/editortab.png" />
+    <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/editortab.png" />
 </p>
 The editor tab shows two code segments. On the left hand side, it is possible to write an assembly program written using the RISC-V RV32(I/M) instruction sets. Whenever any edits are performed in this assembly program - and no syntax errors are found - the assembly code will automatically be assembled and inserted into the simulator.  
 Next, on the right hand side a second code view is displayed. This is a non-interactable view of the current program in its *assembled* state. We may view the assembled program as either disassembled RISC-V instructions, or view the raw binary code. The blue sidebar of the right-hand view may be clicked to set a breakpoint at the given address.
@@ -25,7 +25,7 @@ With a program ready to be simulated, we may now move to the *Processor tab*.
 
 ## The Processor Tab
 <p align="center">
-    <img src="https://github.com/mortbopet/Ripes/blob/2.0-dev/resources/images/processortab.png" />
+    <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/processortab.png" />
 </p>
 The processor tab is where Ripes displays its view of the currently selected processor, as well as any additional information relevant to the execution.
 Apart from the processor view, the processor tab contains the following views:  
@@ -50,19 +50,22 @@ Processor models in Ripes communicate the current state of the datapath through 
 The processor view may be zoomed by performing a **ctrl+scroll** operation (cmd+scroll on OSX).
 
 Clicking a wire highlight the entirety given wire. This is useful when trying to deduce how a signal is routed through the datapath in some of the more complex layouts.
-![Selected port](https://github.com/mortbopet/Ripes/blob/2.0-dev/resources/images/portselected.png)
+![Selected port](https://github.com/mortbopet/Ripes/blob/master/resources/images/portselected.png)
 Given that Ripes simulates the entire datapath of a processor, it is possible to investigate the value of any signal, at any point in time.  
-1. Press the *Display signal values* (8) button. This will display the output values of all output ports in the design. Alternatively, right click on any port and press "*show value*" to display its label.
-2. Hover over any port in the processor view. This will display the underlying name of the port, as well as the current value of the port.
 
-If a port's value label has been made visible, it is possible to change the radix of the displayed value through right-clicking the port label.
+1. Hover over any port in the processor view. This will display the underlying name of the port, as well as the current value of the port.
 <p align="center">
-    <img src="https://github.com/mortbopet/Ripes/blob/2.0-dev/resources/images/portlabel.png" />
+    <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/tooltip.png" />
+</p>
+
+2. Press the *Display signal values* button. This will display the output values of all output ports in the design. Alternatively, right click on any port and press "*show value*" to display its label. If a port's value label has been made visible, it is possible to change the radix of the displayed value through right-clicking the port label.
+<p align="center">
+    <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/portlabel.png" />
 </p>
 
 ## Controlling the Simulator
 The toolbar within Ripes contains all of the relevant actions for controlling the simulator.
-| <img src="https://github.com/mortbopet/Ripes/blob/2.0-dev/resources/icons/cpu.svg" width="100pt"/> | <img src="https://github.com/mortbopet/Ripes/blob/2.0-dev/resources/icons/reset.svg" width="100pt"/> | <img src="https://github.com/mortbopet/Ripes/blob/2.0-dev/resources/icons/reverse.svg" width="100pt"/> | <img src="https://github.com/mortbopet/Ripes/blob/2.0-dev/resources/icons/step.svg" width="100pt"/> | <img src="https://github.com/mortbopet/Ripes/blob/2.0-dev/resources/icons/step-clock.svg" width="100pt"/>| <img src="https://github.com/mortbopet/Ripes/blob/2.0-dev/resources/icons/run.svg" width="100pt"/> | <img src="https://github.com/mortbopet/Ripes/blob/2.0-dev/resources/icons/tag.svg" width="100pt"/> | <img src="https://github.com/mortbopet/Ripes/blob/2.0-dev/resources/icons/spreadsheet.svg" width="100pt"/> |
+| <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/cpu.svg" width="100pt"/> | <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/reset.svg" width="100pt"/> | <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/reverse.svg" width="100pt"/> | <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/step.svg" width="100pt"/> | <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/step-clock.svg" width="100pt"/>| <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/run.svg" width="100pt"/> | <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/tag.svg" width="100pt"/> | <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/spreadsheet.svg" width="100pt"/> |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |**Select Processor**|**Reset**|**Reverse**|**Clock**|**Auto-clock**|**Run**|**Display signal values**|**Show stage table**|
 
@@ -75,17 +78,17 @@ The toolbar within Ripes contains all of the relevant actions for controlling th
 * **Display signal values**: Toggles displaying all output port values of the processor.
 * **Show stage table**: Displays a chart showing which instructions resided in which pipeline stage(s) for each cycle. Stalled stages are indicated with a '-' value. **Note**: Stage information is *not* recorded while executing the processor through the *Run* option.
 <p align="center">
-    <img src="https://github.com/mortbopet/Ripes/blob/2.0-dev/resources/images/stagetable.png" />
+    <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/stagetable.png" />
 </p>
 
 Executing the program loaded earlier, we may observe that in cycle 4, a load-use dependency arises between the 2nd and 3rd instruction. This results in the `ID` stage being stalled for one clock cycle, whilst the load is being performed. Pipeline stalls (due to hazards) and flushes (due to control flow) will be indicated above a pipeline stage as `nop` instructions highlighted in red.
 <p align="center">
-    <img src="https://github.com/mortbopet/Ripes/blob/2.0-dev/resources/images/stalled.png" />
+    <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/stalled.png" />
 </p>
 
 ## Selecting Processor Models
 <p align="center">
-     <img src="https://github.com/mortbopet/Ripes/blob/2.0-dev/resources/icons/cpu.svg" width="100pt"/>
+     <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/cpu.svg" width="100pt"/>
 </p>
 Through providing multiple processor models, Ripes provides the ability to investigate how different microarchitectures affects program execution. The set of processor models shipping in version 2.0 (described below) aims to address each level of added complexity when going from a single cycle processor to a fully functioning, in-order pipelined processor.  
 Ripes provides the following processor models:  
@@ -101,18 +104,18 @@ Furthermore, each processor provides multiple layouts of the processor. By defau
 
 Opening the processor selection dialog, one may choose and configure the current processor:
 <p align="center">
-    <img src="https://github.com/mortbopet/Ripes/blob/2.0-dev/resources/images/processorselection.png" />
+    <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/processorselection.png" />
 </p>
 On the left hand side, each available processor is listed. As for configuration, a layout may be selected from the list of layouts. Note that the layout does **not* affect the inner workings of the processor model, only the displayed components. Finally, it is possible to specify register initializations. These initialization values will be applied to the registers each time the processor is reset.
 
 As an example processor selection, the following image shows the *extended* layout of the *RISC-V 5-stage Processor*:
 <p align="center">
-    <img src="https://github.com/mortbopet/Ripes/blob/2.0-dev/resources/images/expandedprocessor.png" />
+    <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/expandedprocessor.png" />
 </p>
 
 ## The Memory Tab
 <p align="center">
-    <img src="https://github.com/mortbopet/Ripes/blob/2.0-dev/resources/images/memorytab.png" />
+    <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/memorytab.png" />
 </p>
 
 The memory tab provides a view into the entire addressable address space of the processor. Navigating the memory may be done as follows:
