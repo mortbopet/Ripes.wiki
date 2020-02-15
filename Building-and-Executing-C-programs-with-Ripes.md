@@ -1,4 +1,4 @@
-# Executing C programs with Ripes
+# Building and Executing C programs with Ripes
 Any processor model within Ripes which is *not* dependent on user-scheduled code is able to execute any executable compiled for the instruction set of which the processor model implements.  
 The following sections walks through how a `.c` program may be compiled and subsequently executed in the simulator.
 
