@@ -1,13 +1,13 @@
 # Ripes Release Notes
 
-## Ripes v2.0
+## Ripes v2.0.0
 The latest major release of Ripes represents a major overhaul of most parts of the codebase; mainly the simulator/visualization infrastructure as well as most of the MVC models used throughout.  
-As of version 2.0, Ripes is now based on simulators implemented in [VSRTL](https://github.com/mortbopet/VSRTL), a C++ framework for describing and visualizing digital circuits.  
+As of version 2.0.0, Ripes is now based on simulators implemented in [VSRTL](https://github.com/mortbopet/VSRTL), a C++ framework for describing and visualizing digital circuits.  
 For an introduction to many of the new features, please refer to the [introduction](https://github.com/mortbopet/Ripes/wiki/Ripes-Introduction) wiki page.
 
 ### What's new
 #### Multiple Processor Models
-The set of processor models shipping in version 2.0 (described below) aims to address each level of added complexity when going from a single cycle processor to a fully functioning, in-order pipelined processor. Version 2.0 introduces the following processor models:
+The set of processor models shipping in version 2.0.0 (described below) aims to address each level of added complexity when going from a single cycle processor to a fully functioning, in-order pipelined processor. Version 2.0.0 introduces the following processor models:
 
    - Single cycle
    - 5 Stage without hazard detection/resolution and fowarding
