@@ -28,7 +28,7 @@ All UI parts, such as the instruction view and execution statistics are modified
 
 #### ELF support
 Ripes may now load and execute ELF files compiled for the RV32IM instruction set. For a guide on how to compile and execute an example C program, refer to the following wiki page:
-[Executing C programs with Ripes](https://github.com/mortbopet/Ripes/wiki/Building-and-Executing-C-programs-with-Ripes)
+[Building and Executing C Programs with Ripes](https://github.com/mortbopet/Ripes/wiki/Building-and-Executing-C-programs-with-Ripes)
 
 #### UI/Usage Changes
 - The `ecall` function code is now required to be in register `a7`, compatible with the linux ABI as well as other popular educational simulators.
