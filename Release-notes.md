@@ -3,7 +3,7 @@
 ## Ripes v2.0
 The latest major release of Ripes represents a major overhaul of most parts of the codebase; mainly the simulator/visualization infrastructure as well as most of the MVC models used throughout.  
 As of version 2.0, Ripes is now based on simulators implemented in [VSRTL](https://github.com/mortbopet/VSRTL), a C++ framework for describing and visualizing digital circuits.  
-For an introduction to many of the new features, please refer to the [introduction](https://github.com/mortbopet/Ripes/wiki/(2.0)-Introduction) wiki page.
+For an introduction to many of the new features, please refer to the [introduction](https://github.com/mortbopet/Ripes/wiki/Ripes-Introduction) wiki page.
 
 ### What's new
 #### Multiple Processor Models
@@ -28,7 +28,7 @@ All UI parts, such as the instruction view and execution statistics are modified
 
 #### ELF support
 Ripes may now load and execute ELF files compiled for the RV32IM instruction set. For a guide on how to compile and execute an example C program, refer to the following wiki page:
-[Executing C programs with Ripes](https://github.com/mortbopet/Ripes/wiki/(2.0)-Executing-C-programs-with-Ripes)
+[Executing C programs with Ripes](https://github.com/mortbopet/Ripes/wiki/Building-and-Executing-C-programs-with-Ripes)
 
 #### UI/Usage Changes
 - The `ecall` function code is now required to be in register `a7`, compatible with the linux ABI as well as other popular educational simulators.
