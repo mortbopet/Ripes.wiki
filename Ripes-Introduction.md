@@ -125,5 +125,5 @@ Whenever the processor is reset, all memory written during program execution wil
 ## Up Next...
 This concludes the introduction to Ripes and its main features. Reading on, please refer to the following pages:
 - [Adapting Compiler Explorer generated RISC-V assembly code](https://github.com/mortbopet/Ripes/wiki/Adapting-Compiler-Explorer-generated-RISC-V-assembly-code)
-- [Executing ELF Files with Ripes](https://github.com/mortbopet/Ripes/wiki/(2.0)-Executing-ELF-Files-with-Ripes)
+- [Building and Executing C programs with Ripes](https://github.com/mortbopet/Ripes/wiki/Building-and-Executing-C-programs-with-Ripes)
 - Adding new processors
