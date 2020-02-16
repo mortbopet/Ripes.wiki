@@ -31,7 +31,7 @@ Each processor is provided with two layouts:
 Utilizing VSRTLs reversible circuit simulation, it is now possible to "undo" clocking the circuit (denoted as *reversing*). This may come in handy for investigating specific pipeline situations and how they were set up.  
 All UI parts, such as the instruction view and execution statistics are modified accordingly, when reversing the circuit.
 
-#### Interactable Processor View
+#### Interactible Processor View
 - Clicking a port of a component will highlight the wire connected to the given port. This is especially helpful when trying to get an overview of some of the more complex circuit layouts.
 - If a different arrangement of the components is desired, the view may be unlocked (right click outside the processor model). Then, components may be moved and wires may be modified.
 
