@@ -6,6 +6,7 @@
 
 #### VSRTL:
 - Tooltips are no longer shown when hovering over a hidden wire
+- Hovering over a port value label will display the tooltip of the associated port
 
 ## Ripes v2.0.0
 The latest major release of Ripes represents a major overhaul of most parts of the codebase; mainly the simulator/visualization infrastructure as well as most of the MVC models used throughout.  
