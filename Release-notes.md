@@ -3,6 +3,7 @@
 ## Ripes v2.0.1 (in-progress)
 
 ### Bug fixes
+- Fix misaligned PC4 output ports for MEMWB registers in extended layouts for RV5S and RV5S_NO_HZ
 
 #### VSRTL:
 - Tooltips are no longer shown when hovering over a hidden wire
