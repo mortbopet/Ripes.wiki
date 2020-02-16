@@ -1,5 +1,12 @@
 # Ripes Release Notes
 
+## Ripes v2.0.1 (in-progress)
+
+### Bug fixes
+
+#### VSRTL:
+- Tooltips are no longer shown when hovering over a hidden wire
+
 ## Ripes v2.0.0
 The latest major release of Ripes represents a major overhaul of most parts of the codebase; mainly the simulator/visualization infrastructure as well as most of the MVC models used throughout.  
 As of version 2.0.0, Ripes is now based on simulators implemented in [VSRTL](https://github.com/mortbopet/VSRTL), a C++ framework for describing and visualizing digital circuits.  
