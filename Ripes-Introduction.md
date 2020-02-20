@@ -94,8 +94,8 @@ Through providing multiple processor models, Ripes provides the ability to inves
 Ripes provides the following processor models:  
 
 - **RISC-V Single Cycle Processor**
-- **RISC-V 5-Stage Processor without Forwarding or Hazard Detection**
-- **RISC-V 5-Stage Processor Hazard Detection**
+- **RISC-V 5-Stage Processor wo/ Forwarding or Hazard Detection**
+- **RISC-V 5-Stage Processor wo/ Hazard Detection**
 - **RISC-V 5-Stage Processor**
 
 Furthermore, each processor provides multiple layouts of the processor. By default, the following two layouts are provided:  
