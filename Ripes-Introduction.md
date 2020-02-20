@@ -74,7 +74,7 @@ The toolbar within Ripes contains all of the relevant actions for controlling th
 * **Reverse**: Undo's a clock-cycle.
 * **Clock**:  Clock all memory elements in the circuit and updates the state of the circuit.
 * **Auto-clock**: Clocks the circuit with the given frequency specified by the auto-clock interval. Auto-clocking will **stop** once a breakpoint is hit.
-* **Run**: Executes the simulator **without** performing GUI updates, vastly increasing the possible clocking frequency of the simulation. Any print `ecall` functions will still be printed to the output console. Running will **stop** once a breakpoint is hit or an exit `ecall` has been performed.
+* **Run**: Executes the simulator **without** performing GUI updates, executing the simulator as fast as possible. Any print `ecall` functions will still be printed to the output console. Running will **stop** once a breakpoint is hit or an exit `ecall` has been performed.
 * **Display signal values**: Toggles displaying all output port values of the processor.
 * **Show stage table**: Displays a chart showing which instructions resided in which pipeline stage(s) for each cycle. Stalled stages are indicated with a '-' value. **Note**: Stage information is *not* recorded while executing the processor through the *Run* option.
 <p align="center">
