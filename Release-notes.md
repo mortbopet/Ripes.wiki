@@ -7,6 +7,7 @@
 
 ### Bug fixes
 - Fix misaligned PC4 output ports for MEMWB registers in extended layouts for RV5S and RV5S_NO_HZ
+- Fix possible crash when using load dialog after having loaded an ELF file
 
 #### VSRTL:
 - Tooltips are no longer shown when hovering over a hidden wire
