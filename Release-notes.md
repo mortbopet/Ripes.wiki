@@ -4,7 +4,7 @@
 
 ### New features
 - Disassemble view has been reworked to align with a typical `objdump` output, showing labels, instruction addresses etc.
-- Disassembly view now highlights the currently executing instructions
+- Disassembly view now highlights the currently executing instructions for each stage
 
 ### Bug fixes
 - Fix misaligned PC4 output ports for MEMWB registers in extended layouts for RV5S and RV5S_NO_HZ
