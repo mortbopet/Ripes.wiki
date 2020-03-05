@@ -1,6 +1,6 @@
 # Ripes Release Notes
 
-## Ripes v2.0.1 (in-progress)
+## Ripes v2.0.1 
 
 ### New features
 - Disassemble view has been reworked to align with a typical `objdump` output, showing labels, instruction addresses etc.
