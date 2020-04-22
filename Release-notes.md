@@ -1,5 +1,16 @@
 # Ripes Release Notes
 
+## Ripes v2.1.0
+
+### New features
+- 
+
+### Bug fixes
+- The memory viewer in the memory tab is now included in a splitter widget, along with the new cache widget. This fixes an issue when running Ripes on smaller screens, wherein the address column of the memory view was being compressed to a point where the address was not visible. With the splitter, the memory view can now be resized.
+
+#### VSRTL:
+- Signal value labels are now updated once "running" the processor is finished/cancelled.
+
 ## Ripes v2.0.1 
 
 ### New features
