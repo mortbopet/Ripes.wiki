@@ -18,7 +18,7 @@ Before getting started, here are some general notes on cache simulation in Ripes
 
 ### Cache Configuration
 <p align="center">
-    <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/cacheconfig.png" width="700pt"/>
+    <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/cacheconfig.png" width="500pt"/>
 </p>
 The cache is configurable through the following options:
 
