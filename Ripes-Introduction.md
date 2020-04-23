@@ -118,7 +118,8 @@ As an example processor selection, the following image shows the *extended* layo
     <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/memorytab.png" />
 </p>
 
-The memory tab provides a view into the entire addressable address space of the processor. Navigating the memory may be done as follows:
+The memory tab provides a view into the entire addressable address space of the processor, as well as access to Ripes' [cache simulator](https://github.com/mortbopet/Ripes/wiki/Cache-Simulation).  
+Navigating the memory may be done as follows:
 - **Scrolling** the memory view
 - **Go to register** will scroll the memory view to the value currently present in the selected register
 - **Go to section** will scroll the memory view to the address of the given section value in memory (i.e. the instruction memory `.text` segment, the static data `.data` segment etc). Furthermore, a custom address may be specified through the "Address..." option.
