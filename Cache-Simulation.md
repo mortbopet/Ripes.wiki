@@ -2,7 +2,7 @@
 As of version 2.1.0, Ripes includes cache simulation. The cache simulator simulates L1D (data) and L1I (instruction) caches, wherein it is possible to configure the layout and behavior of each cache type. Given this, we are able to analyse the cache performance of our programs to see how different cache designs interact with the memory access patterns which our programs exhibit.
 
 <p align="center">
-    <img src="https://github.com/mortbopet/Ripes/blob/cachesim/resources/images/cacheanimation.gif" width="500" />
+    <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/cacheanimation.gif" width="500" />
 </p>
 
 Before getting started, here are some general notes on cache simulation in Ripes:
@@ -18,7 +18,7 @@ Before getting started, here are some general notes on cache simulation in Ripes
 
 ### Cache Configuration
 <p align="center">
-    <img src="https://github.com/mortbopet/Ripes/blob/cachesim/resources/images/cacheconfig.png" width="700pt"/>
+    <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/cacheconfig.png" width="700pt"/>
 </p>
 The cache is configurable through the following options:
 
@@ -37,7 +37,7 @@ Finally, a **cache indexing breakdown** is provided. This illustration displays 
 ### The Cache View
 Based on the current cache configuration, a visualization of the current state of the cache is provided.
 <p align="center">
-    <img src="https://github.com/mortbopet/Ripes/blob/cachesim/resources/images/cacheview.png" width="400pt"/>
+    <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/cacheview.png" width="400pt"/>
 </p>
 The cache is drawn as a table wherein rows are defined as:
 
@@ -46,7 +46,7 @@ The cache is drawn as a table wherein rows are defined as:
 
 Commonly, a set-associative cache will be drawn as separate tables for each way. This representation is equivalent with the representation used in Ripes, as follows:
 <p align="center">
-    <img src="https://github.com/mortbopet/Ripes/blob/cachesim/resources/images/cachewayexpl.svg" width="700pt"/>
+    <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/cachewayexpl.svg" width="700pt"/>
 </p>
 
 
@@ -65,10 +65,10 @@ The cache view may be interacted with as follows:
 When the cache is indexed, the corresponding _line_ row and _block_ column will be highlighted in yellow. The intersection of these corresponds to all the cells which may contain the cached value. Hence, for a direct mapped cache, only 1 cell will be in the intersection whereas for an _N_-way cache, _N_ cells will be highlighted. In the 4-way set associative cache picture above, we see that 4 cells are highlighted.
 
 ### Cache Access Statistics
-Pressing the <img src="https://github.com/mortbopet/Ripes/blob/cachesim/resources/icons/analytics.svg" width="20pt"/> icon will bring up the cache data plot window.
+Pressing the <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/analytics.svg" width="20pt"/> icon will bring up the cache data plot window.
 <p align="center">
-    <img src="https://github.com/mortbopet/Ripes/blob/cachesim/resources/images/ratioPlot.png" width="350pt"/>
-    <img src="https://github.com/mortbopet/Ripes/blob/cachesim/resources/images/stackedPlot.png" width="350pt"/>
+    <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/ratioPlot.png" width="350pt"/>
+    <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/stackedPlot.png" width="350pt"/>
 </p>
 Here, it is possibly to plot cache access data gathered during program execution. The recorded data is:
 
