@@ -8,6 +8,7 @@
 ### Bug fixes
 - The memory viewer in the memory tab is now included in a splitter widget, along with the new cache widget. This fixes an issue when running Ripes on smaller screens, wherein the address column of the memory view was being compressed to a point where the address was not visible. With the splitter, the memory view can now be resized.
 - Selecting "New program" while an ELF file was loaded would not automatically re-enable the assembly editor.
+- Disassembling AUIPC and LUI instructions showed immediate values as being in base 10 rather than base 16.
 
 #### VSRTL:
 - Signal value labels are now updated once "running" the processor is finished/cancelled.
