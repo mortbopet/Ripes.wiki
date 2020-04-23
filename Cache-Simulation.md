@@ -44,13 +44,13 @@ The cache is drawn as a table wherein rows are defined as:
 - **Cache lines** are delimited with **solid** lines. The indices (index column) represents the index of each cache line.
 - **Cache ways** are contained within a cache line. Ways which map within the same cache line are delimited with **dashed** lines.
 
-Commonly, a set-associative cache will be drawn as separate tables for each way. The representation used within Ripes is equivalent as follows:
+Commonly, a set-associative cache will be drawn as separate tables for each way. This representation is equivalent with the representation used in Ripes, as follows:
 <p align="center">
     <img src="https://github.com/mortbopet/Ripes/blob/cachesim/resources/images/cachewayexpl.svg" width="700pt"/>
 </p>
 
 
-columns are defined as:
+Columns within the cache view are defined as:
 - **V**: Valid bit. Whether the cache way contains valid data.
 - **D**: Dirty bit. Whether the cache way contains dirty data (the cache way was written to, in write-back mode).
 - **LRU**: Visible when `ways > 0` and `Repl. policy = LRU`. A value which was just accessed will have LRU = 0, and a value which is about to be evicted will have an LRU value of `LRU = 2^(ways) - 1`.
