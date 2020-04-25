@@ -8,7 +8,7 @@ The following sections serve as an introduction to the main features of Ripes.
     <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/editortab.png" />
 </p>
 The editor tab shows two code segments. On the left hand side, it is possible to write an assembly program written using the RISC-V RV32(I/M) instruction sets. Whenever any edits are performed in this assembly program - and no syntax errors are found - the assembly code will automatically be assembled and inserted into the simulator.  
-Next, on the right hand side a second code view is displayed. This is a non-interactive view of the current program in its **assembled** state. We may view the assembled program as either disassembled RISC-V instructions, or as the raw binary code. The blue sidebar of the right-hand view may be clicked on to set a breakpoint at the desired address.
+Next, on the right hand side a second code view is displayed. This is a non-interactive view of the current program in its assembled state. We may view the assembled program as either disassembled RISC-V instructions, or as the raw binary code. The blue sidebar of the right-hand view may be clicked on to set a breakpoint at the desired address.
 
 Ripes is bundled with various examples of RISC-V assembly programs, which can be found under the `File->Load Examples` menu.
 
