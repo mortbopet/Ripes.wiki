@@ -8,7 +8,9 @@ Notably, this program contains floating point operations whereas the simulated p
 ## Toolchain
 Initially, note that the RISC-V toolchain available through standard package repositories such as `gcc-7-riscv64-linux-gnu` will _not_ be able to produce files which are executable with the current version of Ripes, even if the `-march=rv32im` switch is used <sup>[1](#rv64tc)</sup>.
 
-Follow the instructions [https://github.com/riscv/riscv-gnu-toolchain](https://github.com/riscv/riscv-gnu-toolchain) for building the newlib toolchain.  
+Ripes requires a bare-metal RISC-V toolchain, specifically `riscv64-unknown-elf-gcc`. This can be fetched from either:
+* Download a prebuilt toolchain from [https://github.com/sifive/freedom-tools/releases](https://github.com/sifive/freedom-tools/releases) for your platform
+* Or, if you prefer to build your own toolchain, follow the instructions [https://github.com/riscv/riscv-gnu-toolchain](https://github.com/riscv/riscv-gnu-toolchain) for building the newlib toolchain.  
 **Note**: the toolchain must be built with `--enable-multilib` to enable targeting 32-bit RISC-V systems.
 
 ## Compiling a Program
