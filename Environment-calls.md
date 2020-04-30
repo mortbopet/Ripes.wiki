@@ -1,4 +1,4 @@
-In Ripes, the following environment calls are supported:
+Ripes supports the following environment calls:
 
 |  `a7`  |          `a0`         |     *Name*     |                          *Description*                         |
 |:--:|:-------------------:|:------------:|:------------------------------------------------------------:|
