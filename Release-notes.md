@@ -3,7 +3,9 @@
 ## Ripes v2.1.0 [WIP]
 
 ### New features
-- 
+- Cache simulation (**elaborate**)
+- Compiler integration **elaborate**)
+- Added overview dialog displaying the supported system calls based on the currently selected processor (ISA/ABI). Located at `Help->System calls`.
 - Added precompiled version of [ranpi.c](https://github.com/mortbopet/Ripes/blob/master/test/riscv-tests/ranpi.c) as a bundled example. With this, users now have easy access to a benchmark-like program for investigating the behavior of a larger program.
 
 ### Bug fixes
