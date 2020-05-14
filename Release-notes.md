@@ -5,6 +5,7 @@
 ### New features
 - Cache simulation (**elaborate**)
 - Compiler integration **elaborate**)
+- A new **symbol navigator** window has been added to the edit tab. Pressing the compass icon in the toolbar of the edit tab will bring up the window. Here, all recorded symbols in the current program is shown, and through this it is possible to navigate the programviewer to any of these symbols. This features is useful when loading large programs with many non-user written symbols, for instance when compiling programs using the standard library.
 - Added overview dialog displaying the supported system calls based on the currently selected processor (ISA/ABI). Located at `Help->System calls`.
 - Added precompiled version of [ranpi.c](https://github.com/mortbopet/Ripes/blob/master/test/riscv-tests/ranpi.c) as a bundled example. With this, users now have easy access to a benchmark-like program for investigating the behavior of a larger program.
 
