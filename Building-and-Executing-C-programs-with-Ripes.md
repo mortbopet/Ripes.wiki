@@ -18,6 +18,11 @@ Ripes requires a bare-metal RISC-V toolchain, specifically `riscv64-unknown-elf-
 With a valid toolchain available, navigate to `Edit->Settings->Editor`. Here, one may provide a bath to a compatible compiler executable, ie. the `riscv64-unknown-elf-gcc` executable. Ripes will automatically try to search for the executable in the current `PATH`. If no compiler was found automatically, one may browse and navigate to the compiler executable. If a valid compiler has been specified, the `compiler path` field will turn green.  
 One may specify additional compiler arguments in the `compiler arguments` field, such as optimization level etc.
 
+**MacOS users** may experience that when trying to register the compiler, a popup may appear stating that ".. was blocked from use because it is not from an identified developer". This will appear for _all_ separate executables used by the toolchain (assembler, linker, etc..). 
+This may be fixed by locating each of the executables mentioned in these popups (all programs are located within the toolchain parent folder) and manually validating through a `right click -> Open`.
+Otherwise, navigate to `Security & Privacy -> General` and allow each of the programs used by the toolchain.  
+Once all these programs have been allowed, toolchain registration should be successful.
+
 ## Compiling and Executing a C program
 Navigate to the editor tab, and select `input type` to C (Note: an error will occur if no valid C compiler has been set). An example program could be:
 ```C
