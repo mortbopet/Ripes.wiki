@@ -14,7 +14,9 @@ Ripes requires a bare-metal RISC-V toolchain, specifically `riscv64-unknown-elf-
 **Note**: the toolchain must be built with `--enable-multilib` to enable targeting 32-bit RISC-V systems.
 
 ## Toolchain Registration
-**Todo: insert settings image**
+<p align="center">
+    <img src="https://github.com/mortbopet/Ripes/blob/file_IO/resources/images/ccsettings.png?raw=true" />
+</p>
 With a valid toolchain available, navigate to `Edit->Settings->Editor`. Here, one may provide a bath to a compatible compiler executable, ie. the `riscv64-unknown-elf-gcc` executable. Ripes will automatically try to search for the executable in the current `PATH`. If no compiler was found automatically, one may browse and navigate to the compiler executable. If a valid compiler has been specified, the `compiler path` field will turn green.  
 One may specify additional compiler arguments in the `compiler arguments` field, such as optimization level etc.
 
