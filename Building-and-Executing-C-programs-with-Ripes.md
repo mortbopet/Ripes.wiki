@@ -41,7 +41,7 @@ int main() {
 ```
 Press the **Todo: insert image** button (or Ctrl+B) to build the program. If no syntax errors were found and the program was built successfully, the produced executable is automatically loaded into the simulator, and visible in the disassembled view to the right in the editor screen. Next, we may simulate the program as usual, by running or stepping through the program.
 
-### Compiling Without the Standard Librari
+### Compiling Without the Standard Library
 When building a C program with C standard library support, a lot of standard library support code gets linked into the executable in turn producing a program which is quite hard to navigate if one wishes to step through the program. In cases where no standard library is required, it is recommended to add the `-nostdlib` flag as a compiler argument. Then, _only_ the C functions written by the user will be linked into the produced executable.
 When doing so, the entry point of the program will be the first instruction in the produced executable. As such, ensure that you manually place the entry point function to be the first function defined in your source code.
 
