@@ -7,8 +7,12 @@ The following sections serve as an introduction to the main features of Ripes.
 <p align="center">
     <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/editortab.png" />
 </p>
-The editor tab shows two code segments. On the left hand side, it is possible to write an assembly program written using the RISC-V RV32(I/M) instruction sets. Whenever any edits are performed in this assembly program - and no syntax errors are found - the assembly code will automatically be assembled and inserted into the simulator.  
-Next, on the right hand side a second code view is displayed. This is a non-interactive view of the current program in its assembled state. We may view the assembled program as either disassembled RISC-V instructions, or as the raw binary code. The blue sidebar of the right-hand view may be clicked on to set a breakpoint at the desired address.
+The editor tab shows two code segments. On the left hand side, it is possible to write an assembly program written using the RISC-V RV32(I/M) instruction sets. Whenever any edits are performed in this assembly program - and no syntax errors are found - the assembly code will automatically be assembled and inserted into the simulator. If a C compiler has been registered, the `input type` may be set to `C`. It is then possible to write, compile and execute C-language programs within Ripes, see
+
+[this wiki page](https://github.com/mortbopet/Ripes/wiki/Building-and-Executing-C-programs-with-Ripes) for more detail.
+
+Next, on the right hand side a second code view is displayed. This is a non-interactive view of the current program in its assembled state, denoted as the _program viewer_. We may view the assembled program as either disassembled RISC-V instructions, or as the raw binary code. The blue sidebar of the right-hand view may be clicked on to set a breakpoint at the desired address.
+Pressing the <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/compass.svg" width="20pt"/> icon will bring up a list of all symbols in the current program. Through this, it is possible to navigate the program viewer to any of these symbols.
 
 Ripes is bundled with various examples of RISC-V assembly programs, which can be found under the `File->Load Examples` menu.
 
