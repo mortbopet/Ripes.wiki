@@ -62,7 +62,7 @@ The cache view may be interacted with as follows:
 - Clicking a block will move the memory view to the corresponding physical address of the cached value.
 - The cache view may be zoomed by performing a `ctrl+scroll` operation (`cmd+scroll on OSX`).
 
-When the cache is indexed, the corresponding _line_ row and _block_ column will be highlighted in yellow. The intersection of these corresponds to all the cells which may contain the cached value. Hence, for a direct mapped cache, only 1 cell will be in the intersection whereas for an _N_-way cache, _N_ cells will be highlighted. In the 4-way set associative cache picture above, we see that 4 cells are highlighted.
+When the cache is indexed, the corresponding _line_ row and _block_ column will be highlighted in yellow. The intersection of these corresponds to all the cells which may contain the cached value. Hence, for a direct mapped cache, only 1 cell will be in the intersection whereas for an _N_-way cache, _N_ cells will be highlighted. In the 4-way set associative cache picture above, we see that 4 cells are highlighted. A cell being highlighted as green indicates a cache hit, whilst red indicates a cache miss. A cell being highlighted in blue indicates that the value is dirty (with write-hit policy "write-back").
 
 ### Cache Access Statistics
 Pressing the <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/analytics.svg" width="20pt"/> icon will bring up the cache data plot window.
