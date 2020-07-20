@@ -1,18 +1,19 @@
 # Ripes Release Notes
 
-## Ripes v2.1.0 [WIP]
+## Ripes v2.1.0
 
 ### New features
 - **Cache simulation**
-  - As of version 2.1.0, Ripes includes cache simulation. The cache simulator simulates L1D (data) and L1I (instruction) caches, wherein it is possible to configure the layout and behavior of each cache type. Given this, we are able to analyse the cache performance of our programs to see how different cache designs interact with the memory access patterns which our programs exhibit.
-  - Refer to [this wiki page](https://github.com/mortbopet/Ripes/wiki/Cache-Simulation) for further info on how to use the cache simulator.
+  - As of version 2.1.0, Ripes includes cache simulation. The cache simulator simulates L1D (data) and L1I (instruction) caches, wherein it is possible to configure the geometry and behavior of each cache type. Similarly to all of the included processor models, it is possible to rewind (undo a clock cycle) the state of the cache simulator to investigate any situation of interest.
+  - Refer to [this wiki page](https://github.com/mortbopet/Ripes/wiki/Cache-Simulation) for more info on how to use the cache simulator.
 - **Compiler integration**
   - It is now possible to write and execute C-language programs right within Ripes. To do so, a compatible compiler must be downloaded and registered with the program. After this, C programs may be written and simulated, with support for most of the C standard library.
-  - Refer to [this wiki page](https://github.com/mortbopet/Ripes/wiki/Building-and-Executing-C-programs-with-Ripes) for further info on how to build and execute C language programs within Ripes.
-- A new **symbol navigator** window has been added to the edit tab. Pressing the compass icon in the toolbar of the edit tab will bring up a list of all symbols in the current program. Through this, it is possible to navigate the program view to any of these symbols. This features is useful when loading large programs with many non-user written symbols, for instance when compiling programs using the standard library.
-- Added overview dialog displaying the supported system calls based on the currently selected processor (ISA/ABI). Located at `Help->System calls`.
+  - Refer to [this wiki page](https://github.com/mortbopet/Ripes/wiki/Building-and-Executing-C-programs-with-Ripes) for more info on how to build and execute C language programs within Ripes.
+- A new **symbol navigator** window has been added to the edit tab. Pressing the compass icon in the toolbar of the edit tab will bring up a list of all symbols in the current program. Through this, it is possible to navigate the program view to any of these symbols. This features is useful when loading large programs with many non user-written symbols, for instance when compiling programs using the C standard library.
+- Added dialog displaying all supported system calls based on the currently selected processor (ISA/ABI). Located at `Help->System calls`.
 - Added precompiled version of [ranpi.c](https://github.com/mortbopet/Ripes/blob/master/test/riscv-tests/ranpi.c) as a bundled example. With this, users now have easy access to a benchmark-like program for investigating the behavior of a larger program.
-- Revamped the built-in console to allow for user input, if required by an executing system call.
+- Added C examples
+- Revamped built-in console to allow for user input, if required by an executing system call.
 - Various settings have been added under a new settings window located under `Edit->Settings`.
 
 ### Bug fixes
