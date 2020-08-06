@@ -1,6 +1,6 @@
 # Ripes Release Notes
 
-## Ripes v2.1.1 
+## Ripes v2.1.1 (unreleased)
 
 ### Bug fixes:
 - Fixes issue with compiler paths containing " " (space) characters not being recognized as valid. 
