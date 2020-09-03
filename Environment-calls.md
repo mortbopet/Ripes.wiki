@@ -1,3 +1,8 @@
+## Supported Environment Calls
+### Version 2.1.0 and later
+All supported environment calls for your version of Ripes is described in the `Help-> System calls` menu, within the application.
+
+### Version 2.0.0
 Ripes supports the following environment calls:
 
 |  `a7`  |          `a0`         |     *Name*     |                          *Description*                         |
@@ -12,8 +17,8 @@ Ripes supports the following environment calls:
 | 36 | (integer to print) | print_unsigned | Prints the value located in `a0` as an unsigned integer |
 | 93 | (status code) | exit | Halts the simulator and exits with status code in `a0` |
 
-
-## Printing to console
+## Example Usage
+### Printing to console
 ```
 .data
 str: .string "abc"
