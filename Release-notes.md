@@ -4,6 +4,7 @@
 
 ### Bug fixes:
 - Fixes issue with compiler paths containing " " (space) characters not being recognized as valid. 
+- System call function register is now explicitly stated when showing system call error messages, as well as in the system call help menu.
 
 ## Ripes v2.1.0
 
