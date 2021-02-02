@@ -2,6 +2,10 @@
 
 ## Ripes v2.1.1 (unreleased)
 
+### New features
+- Complete rework of the assembler/disassembler infrastructure. No changes in user experience, but makes adding new ISAs and ISA extensions orders of magnitude less complex.
+- A user may now toggle ISA extensions for a given processor. These ISA extension changes are reflected in the assembler, syntax highlighter, and C compiler --march strings.
+
 ### Bug fixes:
 - Fixes issue with compiler paths containing " " (space) characters not being recognized as valid. 
 - System call function register is now explicitly stated when showing system call error messages, as well as in the system call help menu.
