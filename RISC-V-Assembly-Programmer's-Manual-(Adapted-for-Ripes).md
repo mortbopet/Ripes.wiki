@@ -114,6 +114,7 @@ Directive    | Arguments                      | Description
 .word        | expression [, expression]*     | 32-bit comma separated words
 .long        | expression [, expression]*     | 32-bit comma separated words
 .zero        | integer                        | emit $integer zero-valued bytes
+.equ         | "string" expression            | Constant definition. Sets the value of 'string' to the expression 
 
 
 Labels
