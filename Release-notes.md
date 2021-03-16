@@ -6,6 +6,7 @@
 - Complete rework of the assembler/disassembler infrastructure. No changes in user experience, but makes adding new ISAs and ISA extensions orders of magnitude less complex.
 - A user may now toggle ISA extensions for a given processor. These ISA extension changes are reflected in the assembler, syntax highlighter, and C compiler --march strings.
 - A 6-stage dual-issue processor model is now available. This is the first processor model in Ripes capable of reaching an IPC < 1 (instructions per cycle).
+- Added `.equ` directive, for defining constants in the assembler.
 
 ### Bug fixes:
 - Fixes issue with compiler paths containing " " (space) characters not being recognized as valid. 
