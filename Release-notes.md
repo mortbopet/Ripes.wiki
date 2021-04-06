@@ -7,13 +7,15 @@
 - A user may now toggle ISA extensions for a given processor. These ISA extension changes are reflected in the assembler, syntax highlighter, and C compiler --march strings.
 - A 6-stage dual-issue processor model is now available. This is the first processor model in Ripes capable of reaching an IPC < 1 (instructions per cycle).
 - Added `.equ` directive, for defining constants in the assembler.
+- **I/O support**:
+  - ...
 
 ### Bug fixes:
 - Fixes issue with compiler paths containing " " (space) characters not being recognized as valid. 
 - System call function register is now explicitly stated when showing system call error messages, as well as in the system call help menu.
 
 ### VSRTL:
-- **Darkmode (?)**
+- Added support for darkmode-style circuit drawing
 
 ## Ripes v2.1.0
 
