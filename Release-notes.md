@@ -9,6 +9,7 @@
 - Added `.equ` directive, for defining constants in the assembler.
 - **I/O support**:
   - ...
+  - Refer to the [wiki page on memory-mapped I/O](https://github.com/mortbopet/Ripes/wiki/Memory-mapped-I-O) for more information
 
 ### Bug fixes:
 - Fixes issue with compiler paths containing " " (space) characters not being recognized as valid. 
