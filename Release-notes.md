@@ -1,12 +1,14 @@
 # Ripes Release Notes
 
-## Ripes v2.1.1 (unreleased)
+## Ripes v2.2 (unreleased)
 
 ### New features
 - Complete rework of the assembler/disassembler infrastructure. No changes in user experience, but makes adding new ISAs and ISA extensions orders of magnitude less complex.
 - A user may now toggle ISA extensions for a given processor. These ISA extension changes are reflected in the assembler, syntax highlighter, and C compiler --march strings.
 - A 6-stage dual-issue processor model is now available. This is the first processor model in Ripes capable of reaching an IPC < 1 (instructions per cycle).
 - Added `.equ` directive, for defining constants in the assembler.
+- Various toolbuttons have been moved to clean up UI
+- It is possible to save and load user cache presets
 - **I/O support**:
   - ...
   - Refer to the [wiki page on memory-mapped I/O](https://github.com/mortbopet/Ripes/wiki/Memory-mapped-I-O) for more information
