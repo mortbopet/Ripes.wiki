@@ -28,11 +28,7 @@ The cache is configurable through the following options:
 - **Wr. hit/Wr. miss**: Cache write policies. Please refer to [this Wikipedia article](https://en.wikipedia.org/wiki/Cache_(computing)#Writing_policies) for further info.
 - **Repl. policy**: Cache replacement policies. Please refer to [this Wikipedia article](https://en.wikipedia.org/wiki/Cache_replacement_policies) for further info.
 
-Furthermore, a variety of presets, which reflect typical cache design points, are made available.  
-
-On the right-hand side of the configuration view we find the statistics view. This view presents access statistics for the current cycle. Furthermore, theoretical cache size (in bits) is calculated. To see a breakdown of the components of this calculation, press the <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/info.svg" width="15pt"/> button.
-
-Finally, a **cache indexing breakdown** is provided. This illustration displays the bits within a memory access address which is used for indexing into the cache; respectively the cache line index, the block index and the tag. This illustration is updating accordingly to the current cache configuration.
+Furthermore, a variety of presets are made available, and you are able to store your own presets for future reference..  
 
 ### The Cache View
 Based on the current cache configuration, a visualization of the current state of the cache is provided.
@@ -64,30 +60,30 @@ The cache view may be interacted with as follows:
 
 When the cache is indexed, the corresponding _line_ row and _block_ column will be highlighted in yellow. The intersection of these corresponds to all the cells which may contain the cached value. Hence, for a direct mapped cache, only 1 cell will be in the intersection whereas for an _N_-way cache, _N_ cells will be highlighted. In the 4-way set associative cache picture above, we see that 4 cells are highlighted. A cell being highlighted as green indicates a cache hit, whilst red indicates a cache miss. A cell being highlighted in blue indicates that the value is dirty (with write-hit policy "write-back").
 
-### Cache Access Statistics
-Pressing the <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/analytics.svg" width="20pt"/> icon will bring up the cache data plot window.
+### Cache Access Statistics & Plotting
+
 <p align="center">
-    <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/ratioPlot.png" width="350pt"/>
-    <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/stackedPlot.png" width="350pt"/>
+    <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/cacheplot.png"/>
 </p>
-Here, it is possibly to plot cache access data gathered during program execution. The recorded data is:
+
+To provide insight to the cache simulation, various cache parameters may be plotted in real-time.
+Each cycle, the following cache access information is recorded:
 
 - **Writes**: # of times the cache was accessed through a write
 - **Reads**: # of times the cache was accessed through a read
 - **Hits**: # of times a cache access (read or write) was a hit
 - **Misses**: # of times a cache access (read or write) was a miss
 - **Writebacks**: # of times a cache line was written back to memory
-- **Total accesses**: Effectively `reads+writes` or `hits+misses`
+- **Access count**: # of times the cache was accessed. Effectively `reads+writes` or `hits+misses`
 
-Two plot types are available:
-- **Ratio**: Compares the ratio of two variable types throughout execution. Examples are:
-  - **Hit rate**: select `Hits/Total accesses`
-  - **Miss rate**: select `Misses/Total accesses`
-- **Stacked**: Displays the cumulative value of each access type over the time of the execution.
+From this, it is possible to plot the ratio between any of these, by selecting the `Numerator` and `Denominator`. For instance, to see the cache hit rate over time, select `Hits` and `Access count`. A moving average plot of the selected variables can be enabled as well. This is useful when identifying at what points in the program that hit rate significantly changes.
 
-The cache plot window furthermore provides the following actions:
-- <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/documents.svg" width="20pt"/>: Copy plot data to clipboard
+To see a breakdown of the theoretical cache size (in bits), press the <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/info.svg" width="15pt"/> button.
+
+At the bottom of the view the following actions are available::
+- <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/documents.svg" width="20pt"/>: Copy cache access information for all cycles to clipboard
 - <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/saveas.svg" width="20pt"/>: Save plot to file
+- <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/crosshair_blue.svg" width="20pt"/> <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/crosshair_gold.svg" width="20pt"/>: Enables plot markers for the total and moving average plots.
 
 ## Example
 The following example illustrates how different cache configurations may have an impact on the hit-rate of a cache. This is shown through the execution of an example program using different cache configurations.
