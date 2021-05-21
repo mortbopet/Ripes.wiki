@@ -40,4 +40,6 @@ The four most important functions for integrating a device into Ripes are:
 * `void memWrite(uint32_t address, uint32_t value, uint32_t size)`: A device can itself call this function during execution to write into simulator memory. `address` is an **absolute** address.
 * `uint32_t memRead(uint32_t address, uint32_t value)`: Similar as above, but allows a device to **read** a value from simulator memory.
 
+If your peripheral requires to call the Qt widget `update` function, you **must** use `emit scheduleUpdate()` if updating from within an `ioRead` or `ioWrite` call. This is because these functions are called from within the simulator, which runs on another thread, and modifications to the Qt UI must be called from the main thread. By calling `emit scheduleUpdate()`, we ensure that there is a cross-thread signal emitted, for scheduling an update of the component in the Qt event loop.
+
 If you create your own device, do not hesitate to submit a pull request to have it included in the next release of Ripes!
