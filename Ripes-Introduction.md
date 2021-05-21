@@ -134,14 +134,17 @@ Whenever the processor is reset, all memory written during program execution wil
 <p align="center">
     <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/cachetab.png" />
 </p>
-Ripes includes a cache simulator, which you can read more about [here](https://github.com/mortbopet/Ripes/wiki/Cache-Simulation) .  
+Ripes includes a cache simulator, which you can read more about
+
+[here](https://github.com/mortbopet/Ripes/wiki/Cache-Simulation).
 
 ## I/O tab
 <p align="center">
     <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/iotabpreview.png" />
 </p>
-Ripes includes memory mapped I/O allowing for interaction with various different simulated devices, which you can read more about [here](https://github.com/mortbopet/Ripes/wiki/Memory-mapped-IO).
+Ripes includes memory mapped I/O allowing for interaction with various different simulated devices, which you can read more about
 
+[here](https://github.com/mortbopet/Ripes/wiki/Memory-mapped-IO).
 
 ## Up Next...
 This concludes the introduction to Ripes and its main features. Reading on, please refer to the following pages:
