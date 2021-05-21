@@ -22,7 +22,11 @@ When accessing devices, we often want to be able to execute the program as fast 
 It is therefore recommended to switch to i.e., the single-cycle processor, as well as to reduce the `Max. cache plot cycles` setting, to reduce the overhead from other parts of the simulator.
 
 ## Example
+This example is written in C, to make life a bit easier. See [https://github.com/mortbopet/Ripes/wiki/Building-and-Executing-C-programs-with-Ripes](Building and Executing C programs with Ripes) for instructions on how to set up compiler support in Ripes.
 
+First, two devices are instantiated; an *LED matrix* device and *Switches* device. Go ahead and select the LED matrix device in the I/O tab, and adjust the `Height` parameter to 1, `Width` parameter to 8, and increase the LED size. In this way, the number of switches matches the size of the matrix. In doing so, notice how the register map as well as the exported symbols from the LED matrix is modified.
+
+Next, navigate to the _editor_ tab and load the `File->Load Example...->C->switchesAndLeds.c` example.
 
 For an assembly example, please reference `File->Load Example...->Assembly->leds.s` built-in example.
 
