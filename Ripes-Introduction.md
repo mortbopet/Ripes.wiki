@@ -69,9 +69,9 @@ Given that Ripes simulates the entire datapath of a processor, it is possible to
 
 ## Controlling the Simulator
 The toolbar within Ripes contains all of the relevant actions for controlling the simulator.
-| <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/cpu.svg" width="100pt"/> | <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/reset.svg" width="100pt"/> | <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/reverse.svg" width="100pt"/> | <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/step.svg" width="100pt"/> | <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/step-clock.svg" width="100pt"/>| <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/run.svg" width="100pt"/> | <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/tag.svg" width="100pt"/> | <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/spreadsheet.svg" width="100pt"/> |
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|**Select Processor**|**Reset**|**Reverse**|**Clock**|**Auto-clock**|**Run**|**Display signal values**|**Show stage table**|
+| <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/cpu.svg" width="100pt"/> | <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/reset.svg" width="100pt"/> | <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/reverse.svg" width="100pt"/> | <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/step.svg" width="100pt"/> | <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/step-clock.svg" width="100pt"/>| <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/run.svg" width="100pt"/> | <img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/spreadsheet.svg" width="100pt"/> |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|**Select Processor**|**Reset**|**Reverse**|**Clock**|**Auto-clock**|**Run**|**Show stage table**|
 
 * **Select Processor**: Opens the processor selection dialog (for details, refer to section below).
 * **Reset**: Resets the processor, setting the program counter to the entry point of the current program, and resets the simulator memory.
@@ -79,8 +79,8 @@ The toolbar within Ripes contains all of the relevant actions for controlling th
 * **Clock**:  Clocks all memory elements in the circuit and updates the state of the circuit.
 * **Auto-clock**: Clocks the circuit with the given frequency specified by the auto-clock interval. Auto-clocking will **stop** once a breakpoint is hit.
 * **Run**: Executes the simulator **without** performing GUI updates, to be as fast as possible. Any print `ecall` functions will still be printed to the output console. Running will **stop** once a breakpoint is hit or an exit `ecall` has been performed.
-* **Display signal values**: Toggles displaying all output port values of the processor.
 * **Show stage table**: Displays a chart showing which instructions resided in which pipeline stage(s) for each cycle. Stalled stages are indicated with a '-' value. **Note**: Stage information is *not* recorded while executing the processor through the *Run* option.
+* Select `View->Show processor signal values` to display all output port values of the processor.
 <p align="center">
     <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/stagetable.png" />
 </p>
@@ -122,7 +122,7 @@ As an example processor selection, the following image shows the *extended* layo
     <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/memorytab.png" />
 </p>
 
-The memory tab provides a view into the entire addressable address space of the processor, as well as access to Ripes' [cache simulator](https://github.com/mortbopet/Ripes/wiki/Cache-Simulation).  
+The memory tab provides a view into the entire addressable address space of the processor.
 Navigating the memory may be done as follows:
 - **Scrolling** the memory view
 - **Go to register** will scroll the memory view to the value currently present in the selected register
@@ -130,9 +130,22 @@ Navigating the memory may be done as follows:
 
 Whenever the processor is reset, all memory written during program execution will be reset to its initial state.
 
+## The Cache tab
+<p align="center">
+    <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/cachetab.png" />
+</p>
+Ripes includes a cache simulator, which you can read more about [here](https://github.com/mortbopet/Ripes/wiki/Cache-Simulation).  
+
+## I/O tab
+<p align="center">
+    <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/iotabpreview.png" />
+</p>
+Ripes includes memory mapped I/O allowing for interaction with various different simulated devices, which you can read more about [here](https://github.com/mortbopet/Ripes/wiki/Memory-mapped-IO).  
+
+
 ## Up Next...
 This concludes the introduction to Ripes and its main features. Reading on, please refer to the following pages:
 - [Cache simulation with Ripes](https://github.com/mortbopet/Ripes/wiki/Cache-Simulation)
 - [Building and Executing C programs with Ripes](https://github.com/mortbopet/Ripes/wiki/Building-and-Executing-C-programs-with-Ripes)
 - [Adapting Compiler Explorer generated RISC-V assembly code](https://github.com/mortbopet/Ripes/wiki/Adapting-Compiler-Explorer-generated-RISC-V-assembly-code)
-- Adding new processors
+- [Interacting with memory-mapped devices](https://github.com/mortbopet/Ripes/wiki/Memory-mapped-IO)
