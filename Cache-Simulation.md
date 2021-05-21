@@ -2,7 +2,7 @@
 As of version 2.1.0, Ripes includes cache simulation. The cache simulator simulates L1D (data) and L1I (instruction) caches, wherein it is possible to configure the layout and behavior of each cache type. Given this, we are able to analyse the cache performance of our programs to see how different cache designs interact with the memory access patterns which our programs exhibit.
 
 <p align="center">
-    <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/cacheanimation.gif" width="500" />
+    <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/cacheanimation.gif"/>
 </p>
 
 Before getting started, here are some general notes on cache simulation in Ripes:
