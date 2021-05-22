@@ -12,13 +12,14 @@
 - A 6-stage dual-issue processor model is now available. This is the first processor model in Ripes capable of reaching an IPC < 1 (instructions per cycle).
 - A 5-stage with hazard detection but no forwarding is now available.
 - Various toolbuttons have been moved to clean up UI
+- Various performance improvements to remove unnecessary model and UI updates
 - Modified cache simulator:
   - Cache is now dedicated to its own separate tab
   - The cache view now visualizes how the block and line indices map into the cache.
   - It is possible to save and load user cache presets
   - More focus on cache statistics, which includes real-time plotting of cache variable ratios as well as plotting of the moving average of a given ratio.
 - A new tab has been added, the 'memory' tab. Here, the scrollable memory viewer is placed, alongside a new view of the memory map of the processor (segments of the loaded program and I/O devices).
-- **I/O support**:
+- I/O support:
   - Memory mapped I/O is now available! Devices may be instantiated, which are automatically placed into the memory map of the system, and accessible by the processor.
   - Refer to the [wiki page on memory-mapped I/O](https://github.com/mortbopet/Ripes/wiki/Memory-mapped-I-O) for more information
 
@@ -28,6 +29,8 @@
 
 ### VSRTL:
 - Added support for darkmode-style circuit drawing
+- Removed an unneeded dynamic_cast which resulted in a large speedup, due to the elimination of a vtable lookup for each port in the design, for each cycle.
+- Remove use of templated `value<T>` function in favor of `uValue/sValue` which is bitwidth aware.
 
 ## Ripes v2.1.0
 
