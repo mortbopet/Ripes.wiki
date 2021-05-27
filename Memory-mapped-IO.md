@@ -26,7 +26,7 @@ Next, navigate to the _editor_ tab and load the `File->Load Example...->C->switc
 > **A note on simulation speed:**  
 > When accessing devices, we often want to be able to execute the program as fast as possible, to make device access as interactive as possible. It is therefore recommended to switch to i.e., the single-cycle processor, as well as to reduce the `Max. cache plot cycles` setting, to reduce the overhead from other parts of the simulator.
 
-Navigate to the _I/O_ tab, and press the _Run_ button (F8), to run the program. Now, when toggling the switches you should see that the corresponding LED lights up in the LED matrix. Try also to just step through the program (F6). Toggle a switch, and you'll notice that the latency between your click and the LED lighting up is substantially larger, due to the reduced clock frequency of the processor.
+Navigate to the _I/O_ tab, and press the _Run_ button (<img src="https://github.com/mortbopet/Ripes/blob/master/resources/icons/run.svg" width="16pt"/>), to run the program. Now, when toggling the switches you should see that the corresponding LED lights up in the LED matrix. Try also to just step through the program (F6). Toggle a switch, and you'll notice that the latency between your click and the LED lighting up is substantially larger, due to the reduced clock frequency of the processor.
 
 ## Adding new devices
 Adding a new device consists mainly of defining the behavior of the device, as well as the visualization for the device. The second part is strictly Qt UI programming, and so will not be explained here.
