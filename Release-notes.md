@@ -9,7 +9,7 @@
   - Makes adding new ISAs and ISA extensions orders of magnitude less complex.
   - Added `.equ` directive, for defining constants in the assembler
 - A user may now toggle ISA extensions for a given processor. These ISA extension changes are reflected in the assembler, syntax highlighter, and C compiler `--march` strings.
-- A 6-stage dual-issue processor model is now available. This is the first processor model in Ripes capable of reaching an IPC < 1 (instructions per cycle).
+- A 6-stage dual-issue processor model is now available. This is the first processor model in Ripes capable of reaching an IPC > 1 (instructions per cycle).
 - A 5-stage with hazard detection but no forwarding is now available.
 - Various toolbuttons have been moved to clean up UI
 - Various performance improvements to remove unnecessary model and UI updates
