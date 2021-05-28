@@ -1,6 +1,6 @@
 # Ripes Release Notes
 
-## Ripes v2.2 (unreleased)
+## Ripes v2.2.0
 
 ### New features
 - Complete rework of the assembler/disassembler infrastructure:
