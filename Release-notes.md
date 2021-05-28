@@ -4,28 +4,26 @@
 
 ### New features
 - Complete rework of the assembler/disassembler infrastructure:
-  - Fixes quite a few bugs that were present in the old assembler
-  - Expression may be used for immediate values
-  - Makes adding new ISAs and ISA extensions orders of magnitude less complex.
+  - Instructions taking immediate values now support simple expression evaluation. Furthermore, any label may be used as an immediate value.
+  - New infrastructure significantly simplifies adding new ISAs and ISA extensions.
   - Added `.equ` directive, for defining constants in the assembler
-- A user may now toggle ISA extensions for a given processor. These ISA extension changes are reflected in the assembler, syntax highlighter, and C compiler `--march` strings.
-- A 6-stage dual-issue processor model is now available. This is the first processor model in Ripes capable of reaching an IPC > 1 (instructions per cycle).
+- ISA extensions can now be toggled for a given processor. ISA extension changes are reflected in the assembler, syntax highlighter, and C compiler `--march` strings.
+- A 6-stage dual-issue processor model is now available. This is the first processor model in Ripes capable of reaching an IPC > 1.
 - A 5-stage with hazard detection but no forwarding is now available.
-- Various toolbuttons have been moved to clean up UI
-- Various performance improvements to remove unnecessary model and UI updates
+- Various toolbuttons have been moved to clean up the UI.
+- Various performance improvements to remove unnecessary model and UI updates.
 - Modified cache simulator:
-  - Cache is now dedicated to its own separate tab
+  - The cache simulator now has a dedicated tab.
   - The cache view now visualizes how the block and line indices map into the cache.
   - It is possible to save and load user cache presets
   - More focus on cache statistics, which includes real-time plotting of cache variable ratios as well as plotting of the moving average of a given ratio.
 - A new tab has been added, the 'memory' tab. Here, the scrollable memory viewer is placed, alongside a new view of the memory map of the processor (segments of the loaded program and I/O devices).
-- I/O support:
-  - Memory mapped I/O is now available! Devices may be instantiated, which are automatically placed into the memory map of the system, and accessible by the processor.
-  - Refer to the [wiki page on memory-mapped I/O](https://github.com/mortbopet/Ripes/wiki/Memory-mapped-I-O) for more information
+- Support for memory mapped I/O is now available. Please refer to the [wiki page on memory-mapped I/O](https://github.com/mortbopet/Ripes/wiki/Memory-mapped-I-O) for more information.
 
 ### Bug fixes:
 - Fixes issue with compiler paths containing " " (space) characters not being recognized as valid. 
 - System call function register is now explicitly stated when showing system call error messages, as well as in the system call help menu.
+- The new assembler infrastructure fixes quite a few bugs in the old assembler.
 
 ### VSRTL:
 - Added support for darkmode-style circuit drawing
