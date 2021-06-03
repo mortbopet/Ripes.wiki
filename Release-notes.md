@@ -1,5 +1,9 @@
 # Ripes Release Notes
 
+## Ripes v2.2.1
+Bug fixes:
+- Fix assembler error on parenthesis inside string directives #91
+
 ## Ripes v2.2.0
 
 ### New features
