@@ -8,7 +8,7 @@ Notably, this program contains floating point operations whereas the simulated p
 ## Toolchain
 Initially, note that the RISC-V toolchain available through standard package repositories such as `gcc-7-riscv64-linux-gnu` will _not_ be able to produce files which are executable with the current version of Ripes, even if the `-march=rv32im` switch is used <sup>[1](#rv64tc)</sup>.
 
-Ripes requires a bare-metal RISC-V toolchain, specifically `riscv64-unknown-elf-gcc`. This can be fetched from either:
+Ripes requires a bare-metal RISC-V toolchain, specifically the tuple`riscv64-unknown-elf-...`. This can be fetched from either:
 * Download a prebuilt toolchain from [https://github.com/sifive/freedom-tools/releases](https://github.com/sifive/freedom-tools/releases) for your platform
 * Or, if you prefer to build your own toolchain, follow the instructions [https://github.com/riscv/riscv-gnu-toolchain](https://github.com/riscv/riscv-gnu-toolchain) for building the newlib toolchain.  
 **Note**: the toolchain must be built with `--enable-multilib` to enable targeting 32-bit RISC-V systems.
@@ -17,7 +17,7 @@ Ripes requires a bare-metal RISC-V toolchain, specifically `riscv64-unknown-elf-
 <p align="center">
     <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/ccsettings.png?raw=true" />
 </p>
-With a valid toolchain available, navigate to `Edit->Settings->Editor`. Here, one may provide a bath to a compatible compiler executable, ie. the `riscv64-unknown-elf-...` executable. Ripes will automatically try to search for the executable in the current `PATH`. If no compiler was found automatically, one may browse and navigate to the compiler executable. If a valid compiler has been specified, the `compiler path` field will turn green.  
+With a valid toolchain available, navigate to `Edit->Settings->Editor`. Here, one may provide a bath to a compatible compiler executable, ie. the `riscv64-unknown-elf-gcc` executable. Ripes will automatically try to search for the executable in the current `PATH`. If no compiler was found automatically, one may browse and navigate to the compiler executable. If a valid compiler has been specified, the `compiler path` field will turn green.  
 One may specify additional compiler arguments in the `compiler arguments` field, such as optimization level etc.
 
 **MacOS users** may experience that when trying to register the compiler, a popup may appear stating that ".. was blocked from use because it is not from an identified developer". This will appear for _all_ separate executables used by the toolchain (assembler, linker, etc..). 
