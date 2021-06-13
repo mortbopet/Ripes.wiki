@@ -4,6 +4,7 @@
 Bug fixes:
 - Fix assembler error on parenthesis inside string directives #91
 - Immediate values inside string directives were being highlighted separately, and not as part of the string
+- Fix possible overwrite of previously saved program when loading a new example
 
 ## Ripes v2.2.0
 
