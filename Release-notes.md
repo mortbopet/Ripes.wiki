@@ -7,6 +7,7 @@ Bug fixes:
 - Fix possible overwrite of previously saved program when loading a new example
 - Fix possible invalid iterator dereference in ProgramViewer
 - Fix (in some cases?)/improve compiler execution on Windows and elaborate compiler error message
+- Change default compiler argument from `static-libgcc` to `-static`
 
 ## Ripes v2.2.0
 
