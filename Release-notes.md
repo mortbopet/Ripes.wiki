@@ -3,6 +3,9 @@
 ## Ripes v2.2.2
 
 ### New features
+- 64 bit support for all current processors, including compiler and assembler support
+- Added a register view in the edit tab
+
 
 ### Bug fixes:
 
