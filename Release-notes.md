@@ -3,11 +3,12 @@
 ## Ripes v2.2.2
 
 ### New features
-- 64 bit support for all current processors, including compiler and assembler support
+- 64 bit support for all current processors, including compiler and assembler support.
 - Added a register view in the edit tab
 
 
 ### Bug fixes:
+- Stage information was not always being update in the program viewer (only an issue with the 6 stage model).
 
 ## Ripes v2.2.1
 Bug fixes:
