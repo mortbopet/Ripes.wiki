@@ -5,6 +5,7 @@
 ### New features
 - 64 bit support for all current processors, including compiler and assembler support.
 - Added a register view in the edit tab
+- The current processor and ISA are now shown in the status bar
 
 
 ### Bug fixes:
