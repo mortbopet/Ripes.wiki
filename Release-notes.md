@@ -7,11 +7,11 @@
 - Added a register view in the edit tab
 - The current processor and ISA are now shown in the status bar
 
-
 ### Bug fixes:
 - Stage information was not always being update in the program viewer (only an issue with the 6 stage model).
 - The symbol navigator was using incorrect symbol addresses. This was only a real issue on large, compiled programs.
 - Fixed layering issues with port value labels
+- Fix crashes on startup and shutdown on macOS
 
 ## Ripes v2.2.1
 Bug fixes:
