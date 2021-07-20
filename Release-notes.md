@@ -2,17 +2,20 @@
 
 ## Ripes v2.2.2
 
-### New features
+### New features/changes
 - 64 bit support for all current processors, including compiler and assembler support.
 - Added a register view in the edit tab
 - The current processor and ISA are now shown in the status bar
 - Added `%hi` and `%lo` relocations
+- Cache plot marker values are now shown in cache legend
 
 ### Bug fixes:
 - Stage information was not always being update in the program viewer (only an issue with the 6 stage model).
 - The symbol navigator was using incorrect symbol addresses. This was only a real issue on large, compiled programs.
 - Fixed layering issues with port value labels
 - Fix crashes on startup and shutdown on macOS
+- Fixed cache graphic not updating after run finished
+- Fixed possible crash when changing cache preset during stepping the processor
 
 ## Ripes v2.2.1
 Bug fixes:
