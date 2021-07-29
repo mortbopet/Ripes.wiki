@@ -3,7 +3,7 @@
 ## Ripes v2.2.2
 
 ### New features/changes
-- 64 bit support (RV64IM) for all current processors. This implies support for RV64IM instructions in the built-in assembler as well as 
+- 64 bit support (RV64IM) for all current processors. This implies support for RV64IM instructions in the built-in assembler as well as compiler support for RV64 compatible baremetal toolchains
 - Added a register view in the edit tab (may be disabled in settings)
 - The current processor and ISA are now shown in the status bar
 - Added `%hi` and `%lo` relocations
