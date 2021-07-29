@@ -3,11 +3,12 @@
 ## Ripes v2.2.2
 
 ### New features/changes
-- 64 bit support for all current processors, including compiler and assembler support.
-- Added a register view in the edit tab
+- 64 bit support (RV64IM) for all current processors, including compiler and assembler support
+- Added a register view in the edit tab (may be disabled in settings)
 - The current processor and ISA are now shown in the status bar
 - Added `%hi` and `%lo` relocations
 - Cache plot marker values are now shown in cache legend
+- Various quality of life changes in the editor (indentation, parenthesis completion, ...)
 
 ### Bug fixes:
 - Stage information was not always being update in the program viewer (only an issue with the 6 stage model).
