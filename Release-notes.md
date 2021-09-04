@@ -1,5 +1,11 @@
 # Ripes Release Notes
 
+## Ripes V2.2.3
+
+### Bug fixes:
+- Memory viewer showing incorrect values for 64-bit processors
+- Fix some 32-bit hardcoding in cache sim and cache viz
+
 ## Ripes v2.2.2
 
 ### New features/changes
