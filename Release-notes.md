@@ -5,6 +5,7 @@
 ### Bug fixes:
 - Memory viewer showing incorrect values for 64-bit processors
 - Fix some 32-bit hardcoding in cache sim and cache viz
+- ProcessorHandler futurewatcher signals were reconnected on each invocation of `run`, essentially creating a linear increase in execution time after each `run`.
 
 ## Ripes v2.2.2
 
