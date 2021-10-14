@@ -1,5 +1,14 @@
 # Ripes Release Notes
 
+## Ripes v2.2.4
+
+### New features:
+- Support for the RISC-V compressed instruction (?)
+ - which processors?
+
+### Bug fixes:
+- Fixed race condition when autoclocking the single cycle processor which allowed for executing instructions beyond an `ecall exit` instruction
+
 ## Ripes V2.2.3
 
 ### Bug fixes:
