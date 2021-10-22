@@ -9,6 +9,7 @@
 ### Bug fixes:
 - Fixed race condition when autoclocking the single cycle processor which allowed for executing instructions beyond an `ecall exit` instruction
 - Fixed issue in verifying ELF flags, which could sometimes lead to compiler autodetection failing
+- Fixed issue in reloading integer settings values which represented unsigned integers
 
 ## Ripes V2.2.3
 
