@@ -7,7 +7,7 @@ The following sections serve as an introduction to the main features of Ripes.
 <p align="center">
     <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/editortab.png" />
 </p>
-The editor tab shows two code segments. On the left hand side, it is possible to write an assembly program written using the RISC-V RV32(I/M) instruction sets. Whenever any edits are performed in this assembly program - and no syntax errors are found - the assembly code will automatically be assembled and inserted into the simulator. If a C compiler has been registered, the `input type` may be set to `C`. It is then possible to write, compile and execute C-language programs within Ripes, see
+The editor tab shows two code segments. On the left hand side, it is possible to write an assembly program written using the RISC-V RV32(I/M/C) instruction sets. Whenever any edits are performed in this assembly program - and no syntax errors are found - the assembly code will automatically be assembled and inserted into the simulator. If a C compiler has been registered, the `input type` may be set to `C`. It is then possible to write, compile and execute C-language programs within Ripes, see
 
 [this wiki page](https://github.com/mortbopet/Ripes/wiki/Building-and-Executing-C-programs-with-Ripes) for more detail.
 
@@ -101,6 +101,7 @@ Ripes provides the following processor models:
 - **RISC-V 5-Stage Processor w/o Forwarding or Hazard Detection**
 - **RISC-V 5-Stage Processor w/o Hazard Detection**
 - **RISC-V 5-Stage Processor**
+- **RISC-V 6-Stage Dual-issue Processor**
 
 Furthermore, each processor provides multiple layouts of the processor. By default, the following two layouts are provided:  
 - **Standard**: A simplified view of the processor. Control components and signals are omitted.
@@ -110,7 +111,10 @@ Opening the processor selection dialog, one may choose and configure the current
 <p align="center">
     <img src="https://github.com/mortbopet/Ripes/blob/master/resources/images/processorselection.png" />
 </p>
-On the left hand side, each available processor is listed. As for configuration, a layout may be selected from the list of layouts. Note that the layout does **not** affect the inner workings of the processor model, only the displayed components. Finally, it is possible to specify register initializations. These initialization values will be applied to the registers each time the processor is reset.
+On the left hand side, each available processor is listed. As for configuration:
+- `ISA Exts.` allows you to toggle ISA extensions for the processor. This will have an effect on which instructions you are able to assemble, as well has which instructions a `C` compiler will generate.
+- A layout may be selected from the list of layouts. Note that the layout does **not** affect the inner workings of the processor model, only the displayed components.
+- It is possible to specify register initializations. These initialization values will be applied to the registers each time the processor is reset.
 
 As an example processor selection, the following image shows the *extended* layout of the *RISC-V 5-stage Processor*:
 <p align="center">
