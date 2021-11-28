@@ -3,13 +3,14 @@
 ## Ripes v2.2.4
 
 ### New features:
-- Support for the RISC-V compressed instruction (?)
- - which processors?
+- Support for the RISC-V compressed instruction set for all processors
+- Support for clang-format'ting `.c` files
 
 ### Bug fixes:
 - Fixed race condition when autoclocking the single cycle processor which allowed for executing instructions beyond an `ecall exit` instruction
 - Fixed issue in verifying ELF flags, which could sometimes lead to compiler autodetection failing
 - Fixed issue in reloading integer settings values which represented unsigned integers
+- A bunch of small fixes to issues relating to persisting save file path information.
 
 ## Ripes V2.2.3
 
