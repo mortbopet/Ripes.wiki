@@ -11,6 +11,7 @@
 - Fixed issue in verifying ELF flags, which could sometimes lead to compiler autodetection failing
 - Fixed issue in reloading integer settings values which represented unsigned integers
 - A bunch of small fixes to issues relating to persisting save file path information.
+- Fixed issue in loading flat binary files containing `0x0D` (CR) characters.
 
 ## Ripes V2.2.3
 
