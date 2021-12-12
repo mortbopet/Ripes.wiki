@@ -5,6 +5,7 @@
 ### New features:
 - Support for the RISC-V compressed instruction set for all processors
 - Support for clang-format'ting `.c` files
+- Added source code stage highlighting. Enabled for C code when programs are compiled with `-g`. 
 
 ### Bug fixes:
 - Fixed race condition when autoclocking the single cycle processor which allowed for executing instructions beyond an `ecall exit` instruction
