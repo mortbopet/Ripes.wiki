@@ -3,7 +3,7 @@
 ## Ripes v2.2.4
 
 ### New features:
-- Support for the RISC-V compressed instruction set for all processors
+- Support for the RISC-V compressed instruction set for all processors (big thanks to @lcgamboa for taking care of the processor model implementation!).
 - Support for clang-format'ting `.c` files
 - Added source code stage highlighting. Enabled for C code when programs are compiled with `-g`. 
 
@@ -13,6 +13,7 @@
 - Fixed issue in reloading integer settings values which represented unsigned integers
 - A bunch of small fixes to issues relating to persisting save file path information.
 - Fixed issue in loading flat binary files containing `0x0D` (CR) characters.
+- Fix issue where parent directories were not being created when saving files.
 
 ## Ripes V2.2.3
 
