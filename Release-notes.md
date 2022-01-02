@@ -5,7 +5,8 @@
 ### New features:
 - Support for the RISC-V compressed instruction set for all processors (big thanks to @lcgamboa for taking care of the processor model implementation!).
 - Support for clang-format'ting `.c` files
-- Added source code stage highlighting. Enabled for C code when programs are compiled with `-g`. 
+- Added source code stage highlighting. Enabled for C code when programs are compiled with `-g`.  
+**Note**: If you've used Ripes prior to this version, you must manually add `-g` to "compiler arguments in `settings->compiler->compiler arguments`. For new users, `-g` will be added by default.
 
 ### Bug fixes:
 - Fixed race condition when autoclocking the single cycle processor which allowed for executing instructions beyond an `ecall exit` instruction
