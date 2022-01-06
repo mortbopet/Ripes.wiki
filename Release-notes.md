@@ -1,5 +1,7 @@
 # Ripes Release Notes
 
+## Ripes v2.2.5
+
 ## Ripes v2.2.4
 
 ### New features:
