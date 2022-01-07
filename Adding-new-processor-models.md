@@ -25,7 +25,12 @@ When verifying your design, it is strongly recommended to do this in conjunction
 
 By using VSRTL to describe our processor models, we get added benefit of a visualization. However, VSRTL is not a fully-fledged HDL and users may find it difficult to express some constucts in it. Furthermore, our models may lack critical behaviours which are inherent to _real_ processor models.
 
-An alternative is to use Verilator-generated models as a backend for Ripes. Through [Verilator](https://www.veripool.org/verilator/), we may take an existing verilog design and compile it into a C++ program. Assuming adequate signals are exposed by the processor, the processor model should be able to be integrated into the Ripes environment. The benefit here goes both ways - by inserting a processor model into the Ripes environment, a designer can use the assembler, instruction visualizer, cache simulation, ... capabilities of Ripes with their own model, while developing it.
+An alternative is to use Verilator-generated models as a backend for Ripes. Through [Verilator](https://www.veripool.org/verilator/), we may take an existing verilog design and compile it into a C++ program. Assuming adequate signals are exposed by the processor, the processor model should be able to be integrated into the Ripes environment.
+
+The benefits are clear - by inserting a processor model into the Ripes environment, a designer can use:
+- the assembler, instruction visualizer, cache simulation capabilities of Ripes with their own model, while developing it
+- ... Or execute a C program directly on your core!
+- If tracing is enabled for the verilated model, this is also a very simple way to generate VCD files for further inspection/debugging
 
 Preliminary work has been done to integrate the [PicoRV32](https://github.com/cliffordwolf/picorv32) core into Ripes. The work is available on [this](https://github.com/mortbopet/Ripes/tree/picorv32/src/processors/PicoRV32) branch. While a simple core, it demonstrates the process of using a Verilator-generated processor model in Ripes. Hopefully, this work can be a foundation/guide to include more complex multi-stage processors.
 
