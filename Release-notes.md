@@ -1,6 +1,6 @@
 # Ripes Release Notes
 
-## Ripes v2.2.4.1
+## Ripes v2.2.5
 
 ### Bug fixes and minor stuff
 - Added new example for reading from STDIN in assembly
