@@ -1,6 +1,11 @@
 # Ripes Release Notes
 
-## Ripes v2.2.5
+## Ripes v2.2.4.1
+
+### Bug fixes and minor stuff
+- Added new example for reading from STDIN in assembly
+- Fixed deadlock when resetting processor while waiting for user input
+- Fixed zombie state when exiting the application while "running" the processor
 
 ## Ripes v2.2.4
 
