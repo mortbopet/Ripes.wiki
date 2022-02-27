@@ -6,7 +6,7 @@
 - Added new example for reading from STDIN in assembly
 - Fixed deadlock when resetting processor while waiting for user input
 - Fixed zombie state when exiting the application while "running" the processor
-- Fixed string literal tokenizer; '\"' and ':' are now allowed inside string directives.
+- Fixed string literal tokenizer; '\\"' and ':' are now allowed inside string directives.
 
 ## Ripes v2.2.4
 
