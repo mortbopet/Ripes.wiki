@@ -7,6 +7,7 @@
 - Fixed deadlock when resetting processor while waiting for user input
 - Fixed zombie state when exiting the application while "running" the processor
 - Fixed string literal tokenizer; '\\"' and ':' are now allowed inside string directives.
+- Added register column to system call help window.
 
 ## Ripes v2.2.4
 
