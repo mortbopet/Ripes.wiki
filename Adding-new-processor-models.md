@@ -3,9 +3,42 @@
 
 ### 1. Write your model
 
+Visual processor models are described in C++ using the [VSRTL](https://github.com/mortbopet/VSRTL) framework. At the end of this page, we also describe how to add a Verilog/SystemVerilog processor to Ripes (experimental).
+The best way of getting started with how to describe your processor model in VSRTL is to take a look at existing implementation, e.g. the [single-cycle processor model](https://github.com/mortbopet/Ripes/blob/master/src/processors/RISC-V/rvss/rvss.h) or the (more complicated) [5 stage processor model](https://github.com/mortbopet/Ripes/blob/master/src/processors/RISC-V/rv5s/rv5s.h). While a bit verbose, the syntax of VSRTL should hopefully be easy to pick up for those familiar with existing HDLs.
+
 ### 2. Create a layout
 
-### 3. ...
+The visualization of a processor model is described visually within a `json` file (e.g. the [standard layout for the single-cycle processor](https://github.com/mortbopet/Ripes/blob/master/src/processors/RISC-V/rvss/rv_ss_standard_layout.json)). In this file, each of the processor components is described (position, shape, size, rotation, ports, label, etc.). It also described the wires that connected the components.
+
+The most convenient way to edit a layout file is within Ripes. In the Processor tab, right-click _outside_ of the processor itself and select `unlock`. You are now free to move around components, ports, and wires. Here is the most important info on component layout editing:
+
+* To add a bend in a wire, simply right-click the wire and select `add wire point`. Wire points are invisible per default, and will only show up when you hover your mouse over them.
+* To merge two (adjacent) wire points, select a point and drag it onto an adjacent point. This will also merge any wires connecting to the dragged point.
+* to scale a component, drag in the lower-right hand corner of it.
+* Labels can be moved by dragging them. Labels for a port can be enabled by right-clicking the port and selecting `show value/label/width`.
+* Ports can be moved by selecting them. Hiding a port will hide any connecting wires. A hidden port will be shown once hovering your mouse over it, in case of wanting to re-enable it.
+* Components can be hidden by right-clicking them and selecting `Hide component`. To show a hidden component, right-click _outside_ of the processor model and select `Hidden components -> ${component you want to show}`.
+
+When you're done with editing the layout of your processor model, simply right-click _inside_ the processor model and select `Layout->Save layout`. This stores the `json` file, which can then be used internally in Ripes or as an input for `Layout->Load layout`.
+
+*Note*: expanding/contracting components is somewhat buggy and does not yet restore layouts in-between expansions/contractions.
+
+### 3. Add the model to Ripes
+
+A directory specific to the new processor model must be created. It must contain the .h file describing the processor and the files describing the layout. To add a processor named new_proc, one must create the following directory and files:
+
+- /src/processors/${ISA}/${model name}
+  - ${model name}.h/cpp
+  - ${model name}_layout.json
+
+Most processor models in Ripes provide two different layouts, a _standard_ and _extended_ layout. The standard layout will hide components that may not be strictly necessary for a user to fully understand when they're just starting out with Ripes. The _extended_ layout will then contain _all_ relevant components of the design.
+
+There are also a number of files where the new processor and its supporting files should be mentioned.
+Here is the list of files where the new processor model has to be added: 
+- [processorregistry.h](https://github.com/mortbopet/Ripes/blob/master/src/processorregistry.h)
+- [processorregistry.cpp](https://github.com/mortbopet/Ripes/blob/master/src/processorregistry.cpp)
+- [layouts.qrc](https://github.com/mortbopet/Ripes/blob/master/src/processors/layouts.qrc)
+- [CMakeLists.txt](https://github.com/mortbopet/Ripes/blob/master/src/processors/CMakeLists.txt)
 
 ### 4. Verify
 see *Debugging & Testing* below
