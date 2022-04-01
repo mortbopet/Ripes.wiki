@@ -157,12 +157,13 @@ An example execution could be:
 ```sh
 ./Ripes 
   --mode sh             \ # Enable command-line mode
-  --src complexMul.s    \ # Input file
+  --src foo.s           \ # Input file
   -t asm                \ # Input file type
-  --proc "RV32_6S_DUAL" \ # Processor model
+  --proc "RV32_5S"      \ # Processor model
   --isaexts M,C         \ # ISA extensions to enable in the assembler/processor  
-  --cpi                 \ # show CPI
-  --cycles                # show # of cycles executed
+  --ipc                 \ # show IPC
+  --cycles              \ # show # of cycles executed
+  --pipeline              # Show pipeline state during execution
 ```
 
 See `./Ripes --help` for further information on using Ripes in command-line mode.
