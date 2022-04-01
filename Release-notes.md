@@ -5,7 +5,7 @@
 ### New Features:
 - Ripes command line mode
   - Ripes can now be executed without the GUI to support batch and headless execution, as well as to integrate into other flows.
-  - An example run is: `./Ripes --mode sh --src complexMul.s -t asm --proc "RV32_6S_DUAL" --isaexts M,C --cpi --cycles`
+  - An example run is: `./Ripes --mode sh --src complexMul.s -t asm --proc "RV32_6S_DUAL" --isaexts M,C --cpi --cycles --pipeline`
   - See `./Ripes --help` for the full list of supported telemetry and options.
 
 ### Bug fixes and minor stuff
