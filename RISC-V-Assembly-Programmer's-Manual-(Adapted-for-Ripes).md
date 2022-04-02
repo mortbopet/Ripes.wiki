@@ -1,2 +1,0 @@
-[The RISC-V Assembly Programmer's Manual](https://github.com/riscv/riscv-asm-manual/blob/master/riscv-asm.md) describes the RISC-V Assembly programming syntax. Everything except for a few assembler directives is supported in the built-in Ripes assembler.  
-Ripes is bundled with various RISC-V assembly examples that explores many of the available assembler directives and instructions located under the `File->Load example` menu.
