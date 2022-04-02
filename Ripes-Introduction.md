@@ -150,13 +150,13 @@ Ripes includes memory mapped I/O allowing for interaction with various different
 
 [here](https://github.com/mortbopet/Ripes/wiki/Memory-mapped-IO).
 
-## Command-line mode
+## Command-line interface
 
 Ripes v.2.2.5 adds support for command-line execution. Through this, programs can be assembled, compiled, and loaded into the simulator, and simulated on any processor model in Ripes.  
 An example execution could be:
 ```sh
 ./Ripes 
-  --mode sh             \ # Enable command-line mode
+  --mode cli            \ # Enable command line interface
   --src foo.s           \ # Input file
   -t asm                \ # Input file type
   --proc "RV32_5S"      \ # Processor model
